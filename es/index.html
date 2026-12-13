@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Recepcionista IA para restaurantes en Madrid | TalkServe AI</title>
+<meta name="description" content="TalkServe AI atiende las llamadas y los WhatsApp de tu restaurante las 24 horas, coge reservas y responde dudas sobre carta y horarios. Demo en directo en Madrid."/>
+<link rel="canonical" href="https://talkserveai.net/es"/>
+<link rel="alternate" hreflang="en" href="https://talkserveai.net/"/>
+<link rel="alternate" hreflang="es" href="https://talkserveai.net/es"/>
+<link rel="alternate" hreflang="x-default" href="https://talkserveai.net/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:locale" content="es_ES"/>
+<meta property="og:site_name" content="TalkServe AI"/>
+<meta property="og:title" content="Recepcionista IA para restaurantes en Madrid | TalkServe AI"/>
+<meta property="og:description" content="TalkServe AI atiende las llamadas y los WhatsApp de tu restaurante las 24 horas, coge reservas y responde dudas sobre carta y horarios. Demo en directo en Madrid."/>
+<meta property="og:url" content="https://talkserveai.net/es"/>
+<meta property="og:image" content="https://talkserveai.net/assets/og-image-es.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Recepcionista IA para restaurantes en Madrid | TalkServe AI"/>
+<meta name="twitter:description" content="TalkServe AI atiende las llamadas y los WhatsApp de tu restaurante las 24 horas, coge reservas y responde dudas sobre carta y horarios. Demo en directo en Madrid."/>
+<meta name="twitter:image" content="https://talkserveai.net/assets/og-image-es.png"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/assets/site.css"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://talkserveai.net/#organization",
+      "name": "TalkServe AI",
+      "url": "https://talkserveai.net/",
+      "logo": "https://talkserveai.net/assets/logo.png",
+      "email": "hello@talkserveai.net",
+      "telephone": "+34 691 582 624",
+      "founder": {
+        "@type": "Person",
+        "name": "Noman Ahmadzai",
+        "sameAs": ["https://www.linkedin.com/in/noman-ahmadzai-798744204/"]
+      },
+      "sameAs": ["https://www.linkedin.com/in/noman-ahmadzai-798744204/"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Madrid",
+        "addressCountry": "ES"
+      },
+      "areaServed": [
+        {"@type": "City", "name": "Madrid"},
+        {"@type": "City", "name": "Houston"},
+        {"@type": "Country", "name": "Spain"},
+        {"@type": "Country", "name": "United States"}
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "ventas",
+        "email": "hello@talkserveai.net",
+        "telephone": "+34 691 582 624",
+        "availableLanguage": ["Spanish", "English", "Dari", "Pashto"]
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://talkserveai.net/#software",
+      "name": "TalkServe AI",
+      "url": "https://talkserveai.net/es",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, phone (Twilio), WhatsApp",
+      "inLanguage": "es",
+      "description": "Recepcionista con inteligencia artificial para restaurantes: atiende llamadas y mensajes de WhatsApp, gestiona reservas y responde preguntas sobre carta y horarios, las 24 horas.",
+      "publisher": {"@id": "https://talkserveai.net/#organization"},
+      "featureList": [
+        "Recepcionista de voz con IA",
+        "Chatbot de WhatsApp",
+        "Respuesta automática de email",
+        "Panel de reservas",
+        "Atención multilingüe",
+        "Desvío a una persona cuando hace falta"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿En cuánto tiempo puedo tener mi recepcionista IA funcionando?",
+          "acceptedAnswer": {"@type": "Answer", "text": "En 24 horas. Nos envías tu carta, horarios y datos del restaurante, configuramos la IA, la probamos a fondo y al día siguiente ya está atendiendo tus llamadas."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Tengo que cambiar el número de teléfono de mi restaurante?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. Podemos desviar tu número actual a la IA o darte un número nuevo dedicado. Las dos opciones funcionan."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué idiomas habla la IA?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Español, inglés, árabe, darí, pastún, urdu, hindi y más. La IA detecta el idioma de quien llama y cambia automáticamente."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si la IA no sabe responder algo?",
+          "acceptedAnswer": {"@type": "Answer", "text": "La IA pasa la llamada a ti o a alguien del equipo. Tú decides qué hacer en los casos complejos; la IA se ocupa de lo habitual para que tu equipo solo atienda lo que de verdad necesita a una persona."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay permanencia? ¿Puedo cancelar cuando quiera?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No hay contratos de larga duración. Es mes a mes. Si no estás contento, puedes cancelar con 30 días de preaviso."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Funciona para varios locales?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Sí. Trabajamos con grupos de restauración con varios locales, con una IA configurada para cada uno y un panel único para supervisarlos todos."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta?",
+          "acceptedAnswer": {"@type": "Answer", "text": "El plan Starter es desde 350 € al mes para un restaurante. Growth y multilocal se presupuestan en la demo gratuita. La alta y el IVA figuran en la propuesta. Es mes a mes, con 30 días de preaviso para cancelar."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sabrán los clientes que hablan con una IA?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Sí, y así debe ser. El asistente se presenta al inicio de la llamada como el asistente virtual del restaurante, de acuerdo con las normas de transparencia del Reglamento Europeo de IA."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué hacéis con los datos de mis clientes?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Solo los usamos para prestar el servicio. Puedes leer el detalle en la Política de privacidad."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<nav>
+  <a href="/es" class="nav-logo"><img src="/assets/logo.svg" alt="" width="22" height="22"/> TalkServe AI</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="/es#como">Cómo funciona</a></li>
+    <li><a href="/es#funciones">Funciones</a></li>
+    <li><a href="/es#du-liban">Caso Du Liban</a></li>
+    <li><a href="/es#precios">Precios</a></li>
+    <li><a href="/es#faq">Preguntas frecuentes</a></li>
+    <li class="nav-lang" aria-label="Language"><a href="/" class="lang-link" hreflang="en" lang="en">EN</a><span aria-hidden="true">|</span><a href="/es" class="lang-link" hreflang="es" lang="es" aria-current="page">ES</a></li>
+    <li><a href="/book" class="nav-cta">Reservar demo</a></li>
+  </ul>
+  <span class="nav-badge">En marcha en Madrid y Houston</span>
+  <button type="button" class="hamburger" aria-label="Menu" onclick="document.getElementById('navLinks').classList.toggle('open')"><span></span><span></span><span></span></button>
+</nav>
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-badge">En funcionamiento en Madrid y Houston</div>
+      <h1>La recepcionista con IA para restaurantes de <em>Madrid</em></h1>
+      <p class="hero-sub">Atiende cada llamada y cada WhatsApp de tu restaurante, coge reservas y responde las preguntas de siempre sobre carta, horarios y alérgenos. En español, inglés y más idiomas, las 24 horas del día, también en pleno servicio.</p>
+      <div class="hero-btns">
+        <a href="/book" class="btn-gold">Reservar una demo gratuita</a>
+        <a href="/book" class="btn-outline" data-whatsapp data-whatsapp-text="Hola, quiero una demo de TalkServe AI para mi restaurante en Madrid.">Escríbenos por WhatsApp</a>
+        <a href="tel:+34911677963" class="btn-outline">Llama a la demo de Madrid</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num">24 h</div><div class="stat-label">Puesta en marcha habitual</div></div>
+        <div class="stat"><div class="stat-num">Mes a mes</div><div class="stat-label">Sin permanencia</div></div>
+        <div class="stat"><div class="stat-num">Tu número</div><div class="stat-label">No hace falta cambiarlo</div></div>
+      </div>
+    </div>
+    <div class="hero-right show-mobile">
+      <div class="hero-card">
+        <div class="hero-card-label">Conversación de ejemplo</div>
+        <div class="hero-card-header">
+          <div class="chat-avatar" aria-hidden="true"><img src="/assets/logo.svg" alt="" width="22" height="22"/></div>
+          <div>
+            <div class="chat-name">Asistente virtual de Du Liban</div>
+            <div class="chat-status">Se identifica como asistente virtual</div>
+          </div>
+        </div>
+        <div class="hero-card-body">
+          <div class="msg msg-ai">Hola, soy el asistente virtual de Du Liban. ¿En qué puedo ayudarte?</div>
+          <div class="msg msg-user">¿Tenéis mesa para 4 esta noche?</div>
+          <div class="msg msg-ai">Sí, hay disponibilidad. ¿A qué hora os vendría bien?</div>
+          <div class="msg msg-user">Sobre las 21:00</div>
+          <div class="msg msg-ai">Apunto 4 personas a las 21:00. ¿Me dices un nombre para la reserva?</div>
+        </div>
+        <div class="hero-card-footer">
+          <span>Ejemplo ilustrativo, no una llamada real</span>
+          <a href="tel:+34911677963" class="hero-call-badge">Probar +34 911 677 963</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-item">Madrid y Houston</span>
+    <span class="ticker-item">Puesta en marcha en 24 horas</span>
+    <span class="ticker-item">Sin permanencia</span>
+    <span class="ticker-item">Español e inglés</span>
+    <span class="ticker-item">Paso a una persona</span>
+    <span class="ticker-item">El asistente se identifica</span>
+    <span class="ticker-item">Reservas en tu calendario</span>
+    <span class="ticker-item">Madrid y Houston</span>
+    <span class="ticker-item">Puesta en marcha en 24 horas</span>
+    <span class="ticker-item">Sin permanencia</span>
+    <span class="ticker-item">Español e inglés</span>
+    <span class="ticker-item">Paso a una persona</span>
+    <span class="ticker-item">El asistente se identifica</span>
+    <span class="ticker-item">Reservas en tu calendario</span>
+  </div>
+</div>
+
+<section class="pad" id="problema">
+  <div class="fade">
+    <div class="section-label">El problema</div>
+    <h2 class="section-title">Cada llamada sin contestar puede ser una <em>mesa vacía</em></h2>
+    <p style="color:var(--muted);">En hora punta nadie tiene una mano libre para coger el teléfono. El cliente que no consigue hablar con nadie casi nunca deja un mensaje: llama al siguiente restaurante.</p>
+  </div>
+  <div class="problems-grid">
+    <div class="problem-card"><div class="problem-num">01</div><div class="problem-title">Llamadas perdidas en pleno servicio</div><p class="problem-desc">Suena el teléfono mientras todo el equipo está en sala o en cocina.</p></div>
+    <div class="problem-card"><div class="problem-num">02</div><div class="problem-title">WhatsApps sin respuesta durante horas</div><p class="problem-desc">Alguien pregunta a las 23:00 si hay mesa mañana y no recibe contestación hasta el día siguiente.</p></div>
+    <div class="problem-card"><div class="problem-num">03</div><div class="problem-title">Las mismas preguntas, muchas veces al día</div><p class="problem-desc">Horario, si hay terraza, si hay opciones sin gluten, cómo llegar.</p></div>
+    <div class="problem-card"><div class="problem-num">04</div><div class="problem-title">Una persona solo para el teléfono</div><p class="problem-desc">Contratar a alguien solo para contestar sale caro. Y aun así, esa persona no trabaja de madrugada.</p></div>
+  </div>
+</section>
+
+<section class="pad" id="funciones">
+  <div class="fade">
+    <div class="section-label">Qué hace</div>
+    <h2 class="section-title">Un solo asistente para el teléfono, <em>WhatsApp</em> y el email</h2>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card"><div class="feature-icon">📞</div><div class="feature-name">Recepcionista de voz con IA</div><p class="feature-desc">Contesta las llamadas al momento, conoce tu carta, horarios y ubicación, y toma reservas. Si la llamada necesita a una persona, la pasa a tu equipo.</p><span class="feature-badge badge-live">En marcha</span></div>
+    <div class="feature-card"><div class="feature-icon">💬</div><div class="feature-name">Chatbot de WhatsApp</div><p class="feature-desc">Responde al instante los mensajes de WhatsApp: dudas, confirmaciones de reserva, carta y peticiones habituales.</p><span class="feature-badge badge-live">En marcha</span></div>
+    <div class="feature-card"><div class="feature-icon">📧</div><div class="feature-name">Respuesta automática de email</div><p class="feature-desc">Lee los emails entrantes (reservas, grupos, catering) y contesta en segundos o los deja preparados para tu equipo.</p><span class="feature-badge badge-live">En marcha</span></div>
+    <div class="feature-card"><div class="feature-icon">📊</div><div class="feature-name">Panel de reservas</div><p class="feature-desc">Todas las reservas y contactos en un solo sitio, con exportación de datos.</p><span class="feature-badge badge-live">En marcha</span></div>
+    <div class="feature-card"><div class="feature-icon">🌍</div><div class="feature-name">Varios idiomas</div><p class="feature-desc">En Du Liban atiende en español e inglés. El asistente puede cambiar al idioma de quien llama cuando ese idioma está configurado para el restaurante.</p><span class="feature-badge badge-live">En marcha</span></div>
+    <div class="feature-card"><div class="feature-icon">⚡</div><div class="feature-name">Puesta en marcha en 24 horas</div><p class="feature-desc">Lo configuramos nosotros. Tú nos pasas la carta, los horarios y tus normas de reserva.</p><span class="feature-badge badge-live">Disponible</span></div>
+  </div>
+</section>
+
+<section class="pad" id="como">
+  <div class="fade">
+    <div class="section-label">Cómo funciona</div>
+    <h2 class="section-title">En marcha en <em>24 horas</em></h2>
+  </div>
+  <div class="steps">
+    <div class="step"><div class="step-num">01</div><div class="step-title">Nos cuentas cómo es tu restaurante</div><p class="step-desc">Carta, horarios, ubicación y normas de reserva.</p></div>
+    <div class="step"><div class="step-num">02</div><div class="step-title">Configuramos tu asistente</div><p class="step-desc">Conectamos tu teléfono, WhatsApp y email. Tú no tienes que tocar nada técnico.</p></div>
+    <div class="step"><div class="step-num">03</div><div class="step-title">Lo probamos contigo</div><p class="step-desc">Hacemos llamadas de prueba y ajustamos respuestas antes de activarlo.</p></div>
+    <div class="step"><div class="step-num">04</div><div class="step-title">Se activa</div><p class="step-desc">Tu asistente empieza a atender y tú sigues el resultado desde el panel.</p></div>
+  </div>
+</section>
+
+<section class="pad" id="du-liban">
+  <div class="fade">
+    <div class="section-label">Caso real</div>
+    <h2 class="section-title">Funcionando cada día en <em>La Moraleja</em></h2>
+    <p style="color:var(--muted);">Du Liban, restaurante libanés en La Moraleja (Alcobendas, Madrid), usa TalkServe AI para atender sus llamadas de reserva, con un panel de operaciones para el equipo.</p>
+  </div>
+  <div class="case-grid">
+    <div class="case-card">
+      <div class="case-flag">🇪🇸</div>
+      <div class="case-name">Du Liban</div>
+      <div class="case-loc">Alcobendas, La Moraleja, Madrid · cocina libanesa</div>
+      <p class="case-desc">Cliente activo. La línea de voz atiende las llamadas de reserva y el equipo sigue el servicio desde un panel. Puedes llamar y oírlo.</p>
+      <ul class="case-facts">
+        <li>Recepcionista de voz con IA para llamadas de reserva</li>
+        <li>Español e inglés</li>
+        <li>Panel de reservas en directo para el equipo</li>
+      </ul>
+      <a href="tel:+34911677963" class="case-call">Llama y pruébalo: +34 911 677 963</a>
+    </div>
+    <div class="case-card">
+      <div class="case-flag">🇺🇸</div>
+      <div class="case-name">Tolo Kabab House</div>
+      <div class="case-loc">Houston, Texas · cocina afgana</div>
+      <p class="case-desc">Cliente activo en Houston. Recepcionista de voz en inglés, español, darí y pastún. La línea de demo es (832) 430-1032.</p>
+      <a href="tel:+18324301032" class="case-call">Demo: (832) 430-1032</a>
+      <p style="margin-top:1.25rem;"><a href="/partners" style="color:var(--gold);">Ver casos reales</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="precios">
+  <div class="fade">
+    <div class="section-label">Precios</div>
+    <h2 class="section-title">Precios claros, <em>sin permanencia</em></h2>
+    <p style="color:var(--muted);">Starter desde 350 € al mes para un restaurante. Growth y multilocal se presupuestan en la demo.</p>
+  </div>
+  <div class="investment-grid">
+    <div class="investment-card featured">
+      <div class="investment-badge">Starter</div>
+      <div class="investment-name">Un restaurante</div>
+      <div class="price-figure">desde 350 €/mes</div>
+      <p class="price-note">Para un restaurante. La alta y el IVA figuran en la propuesta.</p>
+      <ul class="investment-features">
+        <li>Recepcionista de voz</li>
+        <li>Panel de reservas</li>
+        <li>Informe mensual</li>
+        <li>Puesta en marcha en 24 horas</li>
+        <li>Mes a mes, 30 días de preaviso</li>
+      </ul>
+      <a href="/book" class="btn-gold btn-block">Reservar demo</a>
+    </div>
+    <div class="investment-card">
+      <div class="investment-name">Growth</div>
+      <div class="investment-tagline">Presupuesto en la demo</div>
+      <p class="investment-desc">Un restaurante con voz, WhatsApp y email juntos.</p>
+      <ul class="investment-features">
+        <li>Todo lo de Starter</li>
+        <li>WhatsApp</li>
+        <li>Email automático</li>
+        <li>Canales cerrados en la propuesta</li>
+      </ul>
+      <a href="/book" class="btn-outline btn-block">Pedir presupuesto</a>
+    </div>
+    <div class="investment-card">
+      <div class="investment-name">Multilocal</div>
+      <div class="investment-tagline">A medida</div>
+      <p class="investment-desc">Grupos con varios locales.</p>
+      <ul class="investment-features">
+        <li>IA por local</li>
+        <li>Panel unificado</li>
+        <li>Integraciones a medida</li>
+        <li>Condiciones de soporte por escrito</li>
+      </ul>
+      <a href="/book" class="btn-outline btn-block">Hablar del grupo</a>
+    </div>
+  </div>
+  <div class="investment-note">
+    <p>¿No sabes qué plan necesitas? Reserva una llamada de 15 minutos y te lo decimos con sinceridad.</p>
+    <a href="/book" class="btn-gold">Reservar demo gratuita</a>
+  </div>
+</section>
+
+<section class="pad" id="faq">
+  <div style="max-width:720px;margin:0 auto;">
+    <div class="section-label" style="text-align:center;">Preguntas frecuentes</div>
+    <h2 class="section-title" style="text-align:center;margin-bottom:2rem;">Lo que suelen preguntar</h2>
+    <div style="display:flex;flex-direction:column;gap:1rem;">
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+  <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">¿En cuánto tiempo puedo tener mi recepcionista IA funcionando? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+  <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">En 24 horas. Nos envías tu carta, horarios y datos del restaurante, configuramos la IA, la probamos a fondo y al día siguiente ya está atendiendo tus llamadas.</div>
+</div>
+<div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+  <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">¿Tengo que cambiar el número de teléfono de mi restaurante? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+  <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">No. Podemos desviar tu número actual a la IA o darte un número nuevo dedicado. Las dos opciones funcionan.</div>
+</div>
+<div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+  <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">¿Qué idiomas habla la IA? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+  <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">Español, inglés, árabe, darí, pastún, urdu, hindi y más. La IA detecta el idioma de quien llama y cambia automáticamente.</div>
+</div>
+<div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+  <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">¿Qué pasa si la IA no sabe responder algo? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+  <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">La IA pasa la llamada a ti o a alguien del equipo. Tú decides qué hacer en los casos complejos; la IA se ocupa de lo habitual para que tu equipo solo atienda lo que de verdad necesita a una persona.</div>
+</div>
+<div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+  <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">¿Hay permanencia? ¿Puedo cancelar cuando quiera? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+  <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">No hay contratos de larga duración. Es mes a mes. Si no estás contento, puedes cancelar con 30 días de preaviso.</div>
+</div>
+<div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+  <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">¿Funciona para varios locales? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+  <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">Sí. Trabajamos con grupos de restauración con varios locales, con una IA configurada para cada uno y un panel único para supervisarlos todos.</div>
+</div>
+<div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+  <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">¿Cuánto cuesta? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+  <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">El plan Starter es desde 350 € al mes para un restaurante. Growth y multilocal se presupuestan en la demo gratuita. La alta y el IVA figuran en la propuesta. Es mes a mes, con 30 días de preaviso para cancelar.</div>
+</div>
+<div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+  <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">¿Sabrán los clientes que hablan con una IA? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+  <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">Sí, y así debe ser. El asistente se presenta al inicio de la llamada como el asistente virtual del restaurante, de acuerdo con las normas de transparencia del Reglamento Europeo de IA.</div>
+</div>
+<div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+  <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">¿Qué hacéis con los datos de mis clientes? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+  <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">Solo los usamos para prestar el servicio. Puedes leer el detalle en la <a href="/es/privacidad">Política de privacidad</a>.</div>
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="transparencia">
+  <div class="investment-note">
+    <p><strong>Transparencia.</strong> Nuestros asistentes son sistemas de inteligencia artificial. Cuando un cliente llama o escribe, el asistente le informa de que está hablando con un asistente virtual, salvo que resulte evidente por el contexto.</p>
+    <p class="price-note" style="margin:0;">Artículo 50 del Reglamento (UE) 2024/1689.</p>
+  </div>
+</section>
+
+<section id="cta">
+  <div class="section-label">Siguiente paso</div>
+  <h2 class="section-title">Deja de perder llamadas en <em>pleno servicio</em></h2>
+  <p style="color:var(--muted);margin-bottom:2rem;">Reserva una demo gratuita de 15 minutos, escríbenos o llama y habla tú mismo con la IA de Madrid.</p>
+  <div class="hero-btns" style="justify-content:center;margin-bottom:2.5rem;">
+    <a href="/book" class="btn-gold">Reservar demo gratuita</a>
+    <a href="/book" class="btn-outline" data-whatsapp data-whatsapp-text="Hola, quiero una demo de TalkServe AI para mi restaurante.">WhatsApp</a>
+    <a href="tel:+34911677963" class="btn-outline">Llamar al +34 911 677 963</a>
+  </div>
+  <form class="es-form" id="esContact" action="https://formspree.io/f/xwvalojd" method="POST">
+    <input type="hidden" name="_subject" value="Nuevo contacto TalkServe AI (web /es)"/>
+    <input type="hidden" name="source" value="Spanish landing (talkserveai.net/es)"/>
+    <div class="form-row">
+      <div class="form-group"><label for="es-name">Nombre *</label><input id="es-name" type="text" name="name" required autocomplete="name"/></div>
+      <div class="form-group"><label for="es-email">Email *</label><input id="es-email" type="email" name="email" required autocomplete="email"/></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label for="es-phone">Teléfono</label><input id="es-phone" type="tel" name="phone" autocomplete="tel"/></div>
+      <div class="form-group"><label for="es-rest">Nombre del restaurante</label><input id="es-rest" type="text" name="restaurant"/></div>
+    </div>
+    <div class="form-group">
+      <label for="es-loc">Número de locales</label>
+      <select id="es-loc" name="locations" style="background:#1a1a1a;color:var(--text);">
+        <option value="">Selecciona...</option>
+        <option value="1">1 local</option>
+        <option value="2-5">2-5 locales</option>
+        <option value="6-10">6-10 locales</option>
+        <option value="10+">10 o más</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="es-need">¿Qué necesitas?</label>
+      <select id="es-need" name="service" style="background:#1a1a1a;color:var(--text);">
+        <option value="">Selecciona...</option>
+        <option value="voice">Recepcionista de voz</option>
+        <option value="whatsapp">WhatsApp</option>
+        <option value="email">Email</option>
+        <option value="all">Todo</option>
+        <option value="unsure">Todavía no lo sé</option>
+      </select>
+    </div>
+    <div class="form-group"><label for="es-msg">Mensaje (opcional)</label><textarea id="es-msg" name="message"></textarea></div>
+    <label class="check-row"><input type="checkbox" name="privacy_ack" value="yes" required/> <span>He leído la <a href="/es/privacidad">Política de privacidad</a>.</span></label>
+    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off"/>
+    <button type="submit" class="form-submit" id="esSubmit">Enviar, te respondemos en menos de 24 horas</button>
+    <p id="esFormStatus" class="price-note" style="margin-top:0.8rem;" role="status"></p>
+  </form>
+</section>
+<footer>
+  <div>
+    <div class="footer-brand"><img src="/assets/logo.svg" alt="" width="22" height="22"/> TalkServe AI</div>
+    <p class="footer-desc">Recepcionista con IA para restaurantes en Madrid. Llamadas, WhatsApp y email, con paso a una persona.</p>
+  </div>
+  <div class="footer-col">
+    <h4>Servicio</h4>
+    <a href="/es#funciones">Recepcionista de voz</a>
+    <a href="/es#funciones">WhatsApp</a>
+    <a href="/es#funciones">Email</a>
+    <a href="/partners">Casos reales</a>
+  </div>
+  <div class="footer-col">
+    <h4>Empresa</h4>
+    <a href="/about">Nuestra historia</a>
+    <a href="/book">Reservar demo</a>
+    <a href="mailto:hello@talkserveai.net">Contacto</a>
+  </div>
+  <div class="footer-col">
+    <h4>Legal</h4>
+    <a href="mailto:hello@talkserveai.net">hello@talkserveai.net</a>
+    <a href="tel:+34691582624">+34 691 582 624</a>
+    <a href="https://www.linkedin.com/in/noman-ahmadzai-798744204/">LinkedIn</a>
+    <a href="/aviso-legal">Aviso legal</a>
+    <a href="/es/privacidad">Privacidad</a>
+    <a href="/es/terminos">Términos</a>
+  </div>
+</footer>
+<div class="footer-bottom">
+  <p class="ai-disclosure">Nuestros asistentes son sistemas de inteligencia artificial. Cuando un cliente llama o escribe, el asistente le informa de que está hablando con un asistente virtual, salvo que resulte evidente por el contexto.</p>
+  © 2026 TalkServe AI. Creado por <a href="https://noman-portfolio-production.up.railway.app" style="color:var(--gold);text-decoration:none;">Noman Ahmadzai</a> · Madrid
+</div>
+<script>
+function toggleFaq(btn) {
+  var answer = btn.nextElementSibling;
+  var icon = btn.querySelector('span');
+  if (answer.style.display === 'none') { answer.style.display = 'block'; icon.textContent = '−'; }
+  else { answer.style.display = 'none'; icon.textContent = '+'; }
+}
+</script>
+<script>
+document.getElementById('esContact').addEventListener('submit', async function (e) {
+  e.preventDefault();
+  var btn = document.getElementById('esSubmit');
+  var status = document.getElementById('esFormStatus');
+  btn.disabled = true;
+  btn.textContent = 'Enviando...';
+  status.textContent = '';
+  try {
+    var res = await fetch(this.action, { method: 'POST', body: new FormData(this), headers: { 'Accept': 'application/json' } });
+    if (res.ok) {
+      this.reset();
+      status.textContent = 'Mensaje enviado. Te respondemos en menos de 24 horas. Si prefieres, reserva un hueco en la página de demo.';
+    } else {
+      status.textContent = 'No se ha podido enviar. Escríbenos a hello@talkserveai.net.';
+    }
+  } catch (err) {
+    status.textContent = 'No se ha podido enviar. Escríbenos a hello@talkserveai.net.';
+  }
+  btn.disabled = false;
+  btn.textContent = 'Enviar, te respondemos en menos de 24 horas';
+});
+</script>
+<script src="/assets/site-config.js"></script>
+<script src="/assets/site.js"></script>
+</body>
+</html>

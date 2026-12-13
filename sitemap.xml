@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://talkserveai.net/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://talkserveai.net/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://talkserveai.net/es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://talkserveai.net/"/>
+  </url>
+  <url>
+    <loc>https://talkserveai.net/es</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://talkserveai.net/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://talkserveai.net/es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://talkserveai.net/"/>
+  </url>
+  <url>
+    <loc>https://talkserveai.net/about</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://talkserveai.net/integrations</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://talkserveai.net/partners</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://talkserveai.net/trust</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://talkserveai.net/book</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://talkserveai.net/privacy</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://talkserveai.net/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://talkserveai.net/es/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://talkserveai.net/privacy"/>
+  </url>
+  <url>
+    <loc>https://talkserveai.net/es/privacidad</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://talkserveai.net/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://talkserveai.net/es/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://talkserveai.net/privacy"/>
+  </url>
+  <url>
+    <loc>https://talkserveai.net/terms</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://talkserveai.net/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://talkserveai.net/es/terminos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://talkserveai.net/terms"/>
+  </url>
+  <url>
+    <loc>https://talkserveai.net/es/terminos</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://talkserveai.net/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://talkserveai.net/es/terminos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://talkserveai.net/terms"/>
+  </url>
+  <url>
+    <loc>https://talkserveai.net/aviso-legal</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://talkserveai.net/aviso-legal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://talkserveai.net/aviso-legal"/>
+  </url>
+</urlset>
