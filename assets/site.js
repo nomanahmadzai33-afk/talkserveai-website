@@ -3,21 +3,13 @@
   var number = String(cfg.WHATSAPP_NUMBER || "").replace(/\D/g, "");
 
   document.querySelectorAll("[data-whatsapp]").forEach(function (el) {
-    if (!number) {
-      el.setAttribute("data-whatsapp-state", "pending");
-      if (!el.getAttribute("title")) {
-        el.setAttribute("title", "WhatsApp is not published yet. This opens the demo booking page.");
-      }
-      return;
-    }
+    if (!number) return;
     var text = el.getAttribute("data-whatsapp-text") || "";
     var href = "https://wa.me/" + number;
     if (text) href += "?text=" + encodeURIComponent(text);
     el.href = href;
     el.target = "_blank";
     el.rel = "noopener noreferrer";
-    el.removeAttribute("title");
-    el.setAttribute("data-whatsapp-state", "ready");
   });
 
   if (cfg.GOOGLE_SITE_VERIFICATION) {

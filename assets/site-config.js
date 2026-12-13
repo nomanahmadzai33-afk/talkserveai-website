@@ -10,9 +10,8 @@
  *   When a number is set, those controls become https://wa.me/<number>.
  *
  * STARTER_MONTHLY_EUR
- *   Founder-stated Starter rate shown on the site as "from €249/mo".
- *   Confirm or replace this before merging to main. Setup fee and VAT
- *   are not published until they are confirmed.
+ *   Published Starter rate: from €350/mo (desde 350 €/mes).
+ *   Growth and multi-location stay quoted on the demo.
  *
  * Analytics and webmaster tokens stay empty on purpose. Do not paste a
  * GA4 id here until a cookie banner exists (Spanish LSSI). Plausible can
@@ -22,7 +21,7 @@ window.TALKERVE_CONFIG = {
   WHATSAPP_NUMBER: "",
   BOOK_PATH: "/book",
   PORTFOLIO_URL: "https://noman-portfolio-production.up.railway.app",
-  STARTER_MONTHLY_EUR: 249,
+  STARTER_MONTHLY_EUR: 350,
   PLAUSIBLE_DOMAIN: "",
   GA4_MEASUREMENT_ID: "",
   GOOGLE_SITE_VERIFICATION: "",
