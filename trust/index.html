@@ -25,6 +25,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/assets/site.css"/>
+<script src="/assets/lang-resolve.js"></script>
+<script src="/assets/i18n-boot.js"></script>
 </head>
 <body>
 
@@ -32,15 +34,15 @@
 <nav>
   <a href="/" class="nav-logo"><img src="/assets/logo.svg" alt="" width="22" height="22"/> TalkServe AI</a>
   <ul class="nav-links" id="navLinks">
-    <li><a href="/about">Our Story</a></li>
-    <li><a href="/#features">Features</a></li>
-    <li><a href="/partners">Case Studies</a></li>
-    <li><a href="/integrations">Integrations</a></li>
-    <li><a href="/#demo">Live Demo</a></li>
-    <li class="nav-lang" aria-label="Language"><a href="/" class="lang-link" hreflang="en" lang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/es" class="lang-link" hreflang="es" lang="es">ES</a></li>
-    <li><a href="/book" class="nav-cta">Book a Demo</a></li>
+    <li><a href="/about" data-i18n="nav.about">Our Story</a></li>
+    <li><a href="/#features" data-i18n="nav.features">Features</a></li>
+    <li><a href="/partners" data-i18n="nav.partners">Case Studies</a></li>
+    <li><a href="/integrations" data-i18n="nav.integrations">Integrations</a></li>
+    <li><a href="/#demo" data-i18n="nav.demo">Live Demo</a></li>
+    <li class="nav-lang" aria-label="Language"><a href="/" class="lang-link" hreflang="en" lang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/?lang=es" class="lang-link" hreflang="es" lang="es">ES</a></li>
+    <li><a href="/book" class="nav-cta" data-i18n="nav.book">Book a Demo</a></li>
   </ul>
-  <span class="nav-badge">Live in Houston &amp; Madrid</span>
+  <span class="nav-badge" data-i18n="nav.badge">Live in Houston &amp; Madrid</span>
   <div class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">
     <span></span><span></span><span></span>
   </div>
@@ -48,7 +50,7 @@
 
 <section class="subpage-hero">
   <div class="section-label">Trust &amp; Privacy</div>
-  <h2 class="section-title">How we actually <em>handle your data</em></h2>
+  <h2 class="section-title" data-i18n-html="trust.titleHtml">How we actually <em>handle your data</em></h2>
   <p>Plain language, no marketing badges we haven't earned. We are not SOC 2 or ISO certified — here's exactly what we do instead.</p>
 </section>
 
@@ -66,7 +68,7 @@
 
   <div class="trust-block">
     <h3>Where it goes</h3>
-    <p>Calls and messages are processed through two well-known infrastructure providers: <strong>Twilio</strong> (phone and SMS) and <strong>OpenAI</strong> (the AI that understands and responds). Reservation data may also sync to <strong>Google Calendar</strong> or <strong>SevenRooms</strong> when a restaurant uses those integrations. We don't share data with anyone beyond what's necessary to operate the service.</p>
+    <p data-i18n-html="trust.p3Html">Calls and messages are processed through two well-known infrastructure providers: <strong>Twilio</strong> (phone and SMS) and <strong>OpenAI</strong> (the AI that understands and responds). Reservation data may also sync to <strong>Google Calendar</strong> or <strong>SevenRooms</strong> when a restaurant uses those integrations. We don't share data with anyone beyond what's necessary to operate the service.</p>
   </div>
 
   <div class="trust-block">
@@ -81,12 +83,12 @@
 
   <div class="trust-block">
     <h3>Your rights</h3>
-    <p>You can request access to, correction of, or deletion of your data at any time by emailing <a href="mailto:hello@talkserveai.net" style="color:var(--gold);">hello@talkserveai.net</a>.</p>
+    <p data-i18n-html="trust.p6Html">You can request access to, correction of, or deletion of your data at any time by emailing <a href="mailto:hello@talkserveai.net">hello@talkserveai.net</a>.</p>
   </div>
 
   <div class="trust-block">
     <h3>The full policies</h3>
-    <p>This page is a plain-language summary. The documents to read before you sign are the <a href="/privacy" style="color:var(--gold);">Privacy Policy</a>, the <a href="/terms" style="color:var(--gold);">Terms of Service</a> and the <a href="/aviso-legal" style="color:var(--gold);">aviso legal</a>. Items still marked for confirmation on those pages are not finished legal text.</p>
+    <p data-i18n-html="trust.p7Html">This page is a plain-language summary. The documents to read before you sign are the <a href="/privacy">Privacy Policy</a>, the <a href="/terms">Terms of Service</a> and the <a href="/aviso-legal">aviso legal</a>. Items still marked for confirmation on those pages are not finished legal text.</p>
   </div>
   <div class="trust-note">
     <p>We're a small, hands-on team. If you have a data or security question before signing up, email us and we'll answer honestly, including where we don't yet have a formal process.</p>
@@ -98,19 +100,19 @@
 <footer>
   <div>
     <div class="footer-brand"><img src="/assets/logo.svg" alt="" width="22" height="22"/> TalkServe AI</div>
-    <p class="footer-desc">Intelligent AI receptionists and chatbots for restaurants and small businesses. Available 24/7. Setup in under a day.</p>
+    <p class="footer-desc" data-i18n="foot.desc">Intelligent AI receptionists and chatbots for restaurants and small businesses. Available 24/7. Setup in under a day.</p>
   </div>
   <div class="footer-col">
     <h4>Services</h4>
     <a href="/#features">AI Phone Receptionist</a>
     <a href="/#features">WhatsApp Chatbot</a>
     <a href="/#features">Email Auto-Reply</a>
-    <a href="/integrations">Integrations</a>
+    <a href="/integrations" data-i18n="nav.integrations">Integrations</a>
   </div>
   <div class="footer-col">
     <h4>Company</h4>
-    <a href="/about">Our Story</a>
-    <a href="/partners">Case Studies</a>
+    <a href="/about" data-i18n="nav.about">Our Story</a>
+    <a href="/partners" data-i18n="nav.partners">Case Studies</a>
     <a href="/trust">Trust &amp; Privacy</a>
     <a href="/privacy">Privacy Policy</a>
     <a href="/terms">Terms</a>
@@ -125,7 +127,7 @@
   </div>
 </footer>
 <div class="footer-bottom">
-  <p class="ai-disclosure">TalkServe assistants are AI systems. On a call or message, the assistant tells the guest they are speaking with the restaurant's virtual assistant, unless that is already clear from the context.</p>
+  <p class="ai-disclosure" data-i18n="foot.disclosure">TalkServe assistants are AI systems. On a call or message, the assistant tells the guest they are speaking with the restaurant's virtual assistant, unless that is already clear from the context.</p>
   © 2026 TalkServe AI. All rights reserved. Built with ❤️ for the hospitality industry.<br/>
   Built by <a href="https://noman-portfolio-production.up.railway.app" style="color:var(--gold);text-decoration:none;">Noman Ahmadzai</a> · Madrid, Spain
 </div>
@@ -245,6 +247,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <script src="/assets/site-config.js"></script>
 <script src="/assets/site.js"></script>
+<script src="/assets/i18n.js"></script>
 </body>
 </html>
 

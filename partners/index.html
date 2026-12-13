@@ -25,6 +25,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/assets/site.css"/>
+<script src="/assets/lang-resolve.js"></script>
+<script src="/assets/i18n-boot.js"></script>
 </head>
 <body>
 
@@ -32,23 +34,23 @@
 <nav>
   <a href="/" class="nav-logo"><img src="/assets/logo.svg" alt="" width="22" height="22"/> TalkServe AI</a>
   <ul class="nav-links" id="navLinks">
-    <li><a href="/about">Our Story</a></li>
-    <li><a href="/#features">Features</a></li>
-    <li><a href="/partners">Case Studies</a></li>
-    <li><a href="/integrations">Integrations</a></li>
-    <li><a href="/#demo">Live Demo</a></li>
-    <li class="nav-lang" aria-label="Language"><a href="/" class="lang-link" hreflang="en" lang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/es" class="lang-link" hreflang="es" lang="es">ES</a></li>
-    <li><a href="/book" class="nav-cta">Book a Demo</a></li>
+    <li><a href="/about" data-i18n="nav.about">Our Story</a></li>
+    <li><a href="/#features" data-i18n="nav.features">Features</a></li>
+    <li><a href="/partners" data-i18n="nav.partners">Case Studies</a></li>
+    <li><a href="/integrations" data-i18n="nav.integrations">Integrations</a></li>
+    <li><a href="/#demo" data-i18n="nav.demo">Live Demo</a></li>
+    <li class="nav-lang" aria-label="Language"><a href="/" class="lang-link" hreflang="en" lang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/?lang=es" class="lang-link" hreflang="es" lang="es">ES</a></li>
+    <li><a href="/book" class="nav-cta" data-i18n="nav.book">Book a Demo</a></li>
   </ul>
-  <span class="nav-badge">Live in Houston &amp; Madrid</span>
+  <span class="nav-badge" data-i18n="nav.badge">Live in Houston &amp; Madrid</span>
   <div class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">
     <span></span><span></span><span></span>
   </div>
 </nav>
 
 <section class="subpage-hero">
-  <div class="section-label">Case Studies</div>
-  <h2 class="section-title">Restaurants running TalkServe AI <em>right now</em></h2>
+  <div class="section-label" data-i18n="nav.partners">Case Studies</div>
+  <h2 class="section-title" data-i18n-html="partners.titleHtml">Restaurants running TalkServe AI <em>right now</em></h2>
   <p>Two active clients, on two continents. These are live phone lines you can call today.</p>
 </section>
 
@@ -92,19 +94,19 @@
 <footer>
   <div>
     <div class="footer-brand"><img src="/assets/logo.svg" alt="" width="22" height="22"/> TalkServe AI</div>
-    <p class="footer-desc">Intelligent AI receptionists and chatbots for restaurants and small businesses. Available 24/7. Setup in under a day.</p>
+    <p class="footer-desc" data-i18n="foot.desc">Intelligent AI receptionists and chatbots for restaurants and small businesses. Available 24/7. Setup in under a day.</p>
   </div>
   <div class="footer-col">
     <h4>Services</h4>
     <a href="/#features">AI Phone Receptionist</a>
     <a href="/#features">WhatsApp Chatbot</a>
     <a href="/#features">Email Auto-Reply</a>
-    <a href="/integrations">Integrations</a>
+    <a href="/integrations" data-i18n="nav.integrations">Integrations</a>
   </div>
   <div class="footer-col">
     <h4>Company</h4>
-    <a href="/about">Our Story</a>
-    <a href="/partners">Case Studies</a>
+    <a href="/about" data-i18n="nav.about">Our Story</a>
+    <a href="/partners" data-i18n="nav.partners">Case Studies</a>
     <a href="/trust">Trust &amp; Privacy</a>
     <a href="/privacy">Privacy Policy</a>
     <a href="/terms">Terms</a>
@@ -119,7 +121,7 @@
   </div>
 </footer>
 <div class="footer-bottom">
-  <p class="ai-disclosure">TalkServe assistants are AI systems. On a call or message, the assistant tells the guest they are speaking with the restaurant's virtual assistant, unless that is already clear from the context.</p>
+  <p class="ai-disclosure" data-i18n="foot.disclosure">TalkServe assistants are AI systems. On a call or message, the assistant tells the guest they are speaking with the restaurant's virtual assistant, unless that is already clear from the context.</p>
   © 2026 TalkServe AI. All rights reserved. Built with ❤️ for the hospitality industry.<br/>
   Built by <a href="https://noman-portfolio-production.up.railway.app" style="color:var(--gold);text-decoration:none;">Noman Ahmadzai</a> · Madrid, Spain
 </div>
@@ -239,6 +241,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <script src="/assets/site-config.js"></script>
 <script src="/assets/site.js"></script>
+<script src="/assets/i18n.js"></script>
 </body>
 </html>
 
