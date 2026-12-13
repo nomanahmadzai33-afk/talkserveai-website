@@ -3,30 +3,20 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<link rel="canonical" href="https://talkserveai.net/book"/>
 <title>Book a Demo — TalkServe AI</title>
 <meta name="description" content="Book a free demo of TalkServe AI — the AI receptionist for restaurants. Available in English and Spanish. We'll reach out within 24 hours."/>
 <meta property="og:type" content="website"/>
-<meta property="og:locale" content="en_US"/>
-<meta property="og:site_name" content="TalkServe AI"/>
 <meta property="og:title" content="Book a Demo — TalkServe AI"/>
 <meta property="og:description" content="Tell us about your restaurant. We'll reach out within 24 hours to set up your AI receptionist — voice, WhatsApp, and email."/>
 <meta property="og:url" content="https://talkserveai.net/book"/>
 <meta property="og:image" content="https://talkserveai.net/assets/og-image.png"/>
-<meta property="og:image:width" content="1200"/>
-<meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Book a Demo — TalkServe AI"/>
 <meta name="twitter:description" content="Book a free demo of TalkServe AI. English &amp; Español. We reply within 24 hours."/>
-<meta name="twitter:image" content="https://talkserveai.net/assets/og-image.png"/>
-<link rel="icon" href="/favicon.ico" sizes="any"/>
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙</text></svg>"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/assets/site.css"/>
-<script src="/assets/lang-resolve.js"></script>
-<script src="/assets/i18n-boot.js"></script>
 <style>
 /* Step 3: real-time slot picker (live Google Calendar availability) */
 .slots-tz-note{color:var(--muted2);font-size:0.8rem;margin-bottom:1.25rem;}
@@ -54,17 +44,16 @@
 
 <!-- NAV -->
 <nav>
-  <a href="/" class="nav-logo"><img src="/assets/logo.svg" alt="" width="22" height="22"/> TalkServe AI</a>
+  <a href="/" class="nav-logo">🎙 TalkServe AI</a>
   <ul class="nav-links" id="navLinks">
-    <li><a href="/about" data-i18n="nav.about">Our Story</a></li>
-    <li><a href="/#features" data-i18n="nav.features">Features</a></li>
-    <li><a href="/partners" data-i18n="nav.partners">Case Studies</a></li>
-    <li><a href="/integrations" data-i18n="nav.integrations">Integrations</a></li>
-    <li><a href="/#demo" data-i18n="nav.demo">Live Demo</a></li>
-    <li class="nav-lang" aria-label="Language"><a href="/" class="lang-link" hreflang="en" lang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/?lang=es" class="lang-link" hreflang="es" lang="es">ES</a></li>
-    <li><a href="/book" class="nav-cta" data-i18n="nav.book">Book a Demo</a></li>
+    <li><a href="/about">Our Story</a></li>
+    <li><a href="/#features">Features</a></li>
+    <li><a href="/partners">Case Studies</a></li>
+    <li><a href="/integrations">Integrations</a></li>
+    <li><a href="/#demo">Live Demo</a></li>
+    <li><a href="#" onclick="openContactModal('Book a Demo');return false;" class="nav-cta">Book a Demo</a></li>
   </ul>
-  <span class="nav-badge" data-i18n="nav.badge">Live in Houston &amp; Madrid</span>
+  <span class="nav-badge">Live in Houston &amp; Madrid</span>
   <div class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">
     <span></span><span></span><span></span>
   </div>
@@ -73,7 +62,7 @@
 <section class="subpage-hero">
   <div class="section-label" data-i18n="label">BOOK A DEMO</div>
   <h2 class="section-title" data-i18n="title">Never Miss <em>Another Call</em></h2>
-  <p data-i18n="sub">Tell us about your restaurant. We'll reach out within 24 hours. A typical setup is live within 24 hours after we have your menu, hours and reservation rules.</p>
+  <p data-i18n="sub">Tell us about your restaurant. We'll reach out within 24 hours to set up your AI receptionist — voice, WhatsApp and email, live in days.</p>
 </section>
 
 <div class="book-wrap" id="bookWrap">
@@ -157,8 +146,8 @@
   <div class="book-form-card book-success" id="bookSuccess" style="display:none;">
     <div id="bookSuccessBody">
       <div class="success-icon">🎉</div>
-      <h4 data-i18n="successTitle">Request received</h4>
-      <p data-i18n="successBody">Thanks. We've received your details and will reach out within 24 hours.</p>
+      <h4 data-i18n="successTitle">You're on the list!</h4>
+      <p data-i18n="successBody">Thanks — we've received your details and will reach out within 24 hours to schedule your setup call.</p>
       <p class="book-success-note" data-i18n="successNote">Prefer to talk right now? Call one of our live AI agents:</p>
       <div class="book-success-calls">
         <a href="tel:+18324301032" class="btn-outline">🇺🇸 Houston — (832) 430-1032</a>
@@ -172,24 +161,21 @@
 
 <footer>
   <div>
-    <div class="footer-brand"><img src="/assets/logo.svg" alt="" width="22" height="22"/> TalkServe AI</div>
-    <p class="footer-desc" data-i18n="foot.desc">Intelligent AI receptionists and chatbots for restaurants and small businesses. Available 24/7. Setup in under a day.</p>
+    <div class="footer-brand">🎙 TalkServe AI</div>
+    <p class="footer-desc">Intelligent AI receptionists and chatbots for restaurants and small businesses. Available 24/7. Setup in under a day.</p>
   </div>
   <div class="footer-col">
     <h4>Services</h4>
     <a href="/#features">AI Phone Receptionist</a>
     <a href="/#features">WhatsApp Chatbot</a>
     <a href="/#features">Email Auto-Reply</a>
-    <a href="/integrations" data-i18n="nav.integrations">Integrations</a>
+    <a href="/integrations">Integrations</a>
   </div>
   <div class="footer-col">
     <h4>Company</h4>
-    <a href="/about" data-i18n="nav.about">Our Story</a>
-    <a href="/partners" data-i18n="nav.partners">Case Studies</a>
+    <a href="/about">Our Story</a>
+    <a href="/partners">Case Studies</a>
     <a href="/trust">Trust &amp; Privacy</a>
-    <a href="/privacy">Privacy Policy</a>
-    <a href="/terms">Terms</a>
-    <a href="/aviso-legal">Aviso legal</a>
     <a href="mailto:hello@talkserveai.net">Contact Us</a>
   </div>
   <div class="footer-col">
@@ -199,8 +185,7 @@
     <a href="https://www.linkedin.com/in/noman-ahmadzai-798744204/">LinkedIn</a>
   </div>
 </footer>
-<div class="footer-bottom">
-  <p class="ai-disclosure" data-i18n="foot.disclosure">TalkServe assistants are AI systems. On a call or message, the assistant tells the guest they are speaking with the restaurant's virtual assistant, unless that is already clear from the context.</p>© 2026 TalkServe AI. All rights reserved.</div>
+<div class="footer-bottom">© 2026 TalkServe AI. All rights reserved.</div>
 
 <!-- CONTACT FORM MODAL (shared, for nav "Book a Demo" consistency with rest of site) -->
 <div class="contact-modal" id="contactModal">
@@ -320,7 +305,7 @@ const BOOK_I18N = {
   en: {
     label: 'BOOK A DEMO',
     title: 'Never Miss <em>Another Call</em>',
-    sub: "Tell us about your restaurant. We'll reach out within 24 hours. A typical setup is live within 24 hours after we have your menu, hours and reservation rules.",
+    sub: "Tell us about your restaurant. We'll reach out within 24 hours to set up your AI receptionist — voice, WhatsApp and email, live in days.",
     langPrompt: 'Choose your language to continue',
     formTitle: 'Tell us about your restaurant',
     formSub: "We'll reach out within 24 hours to schedule your setup call.",
@@ -335,8 +320,8 @@ const BOOK_I18N = {
     submit: 'See Available Times →',
     sending: 'Finding available times...',
     error: 'Something went wrong — please try again, or email hello@talkserveai.net',
-    successTitle: "Request received",
-    successBody: "Thanks. We've received your details and will reach out within 24 hours.",
+    successTitle: "You're on the list! 🎉",
+    successBody: "Thanks — we've received your details and will reach out within 24 hours to schedule your setup call.",
     successNote: 'Prefer to talk right now? Call one of our live AI agents:',
     finePrint: 'Every setup call is confirmed personally by our team — never scheduled automatically.',
     switchTo: '🇪🇸 Español',
@@ -362,7 +347,7 @@ const BOOK_I18N = {
   es: {
     label: 'RESERVA UNA DEMO',
     title: 'No Vuelvas a <em>Perder Una Llamada</em>',
-    sub: 'Cuéntanos sobre tu restaurante. Te contactaremos en menos de 24 horas. La puesta en marcha habitual es en 24 horas, cuando ya tenemos la carta, los horarios y las normas de reserva.',
+    sub: 'Cuéntanos sobre tu restaurante. Te contactaremos en menos de 24 horas para configurar tu recepcionista de IA — voz, WhatsApp y email, en funcionamiento en días.',
     langPrompt: 'Elige tu idioma para continuar',
     formTitle: 'Cuéntanos sobre tu restaurante',
     formSub: 'Te contactaremos en menos de 24 horas para agendar tu llamada de configuración.',
@@ -377,7 +362,7 @@ const BOOK_I18N = {
     submit: 'Ver Horarios Disponibles →',
     sending: 'Buscando horarios disponibles...',
     error: 'Algo salió mal — inténtalo de nuevo o escribe a hello@talkserveai.net',
-    successTitle: 'Solicitud recibida',
+    successTitle: '¡Ya estás en la lista! 🎉',
     successBody: 'Gracias — hemos recibido tus datos y te contactaremos en menos de 24 horas para agendar tu llamada.',
     successNote: '¿Prefieres hablar ahora? Llama a uno de nuestros agentes de IA en vivo:',
     finePrint: 'Cada llamada de configuración la confirma personalmente nuestro equipo — nunca se agenda de forma automática.',
@@ -403,20 +388,9 @@ const BOOK_I18N = {
   }
 };
 
-function bookDict(lang) {
-  var code = lang || getLang();
-  var base = BOOK_I18N[code] || BOOK_I18N.en;
-  if (!(window.TalkServeI18n && TalkServeI18n.t)) return base;
-  var merged = Object.assign({}, base);
-  Object.keys(BOOK_I18N.en).forEach(function (k) {
-    var v = TalkServeI18n.t('book.' + k);
-    if (v) merged[k] = v;
-  });
-  return merged;
-}
-
 function applyBookLang(lang) {
-  const dict = bookDict(lang);
+  const dict = BOOK_I18N[lang];
+  document.getElementById('htmlRoot').lang = lang;
   document.querySelectorAll('[data-i18n]').forEach(function(el) {
     const key = el.getAttribute('data-i18n');
     if (dict[key] !== undefined) el.innerHTML = dict[key];
@@ -425,41 +399,23 @@ function applyBookLang(lang) {
     const key = el.getAttribute('data-i18n-ph');
     if (dict[key] !== undefined) el.setAttribute('placeholder', dict[key]);
   });
-  var languageField = document.getElementById('formLanguage');
-  if (languageField) {
-    languageField.value = (window.TalkServeI18n && TalkServeI18n.label(lang)) || lang || 'English';
-  }
-  var switchBtn = document.getElementById('langSwitchBtn');
-  if (switchBtn) switchBtn.hidden = true;
-}
-
-function showBookForm() {
-  var step = document.getElementById('langStep');
-  var card = document.getElementById('bookFormCard');
-  var slots = document.getElementById('bookSlotsCard');
-  var success = document.getElementById('bookSuccess');
-  if (!card || (slots && slots.style.display === 'block') || (success && success.style.display === 'block')) return;
-  if (step) step.style.display = 'none';
-  card.style.display = 'block';
+  document.getElementById('formLanguage').value = (lang === 'es') ? 'Spanish / Español' : 'English';
+  document.getElementById('langSwitchBtn').textContent = dict.switchTo;
 }
 
 document.querySelectorAll('.lang-btn').forEach(function(btn) {
   btn.addEventListener('click', function() {
     const lang = btn.getAttribute('data-lang');
-    if (window.TalkServeI18n) TalkServeI18n.setLang(lang);
-    else applyBookLang(lang);
-    showBookForm();
+    applyBookLang(lang);
+    document.getElementById('langStep').style.display = 'none';
+    document.getElementById('bookFormCard').style.display = 'block';
+    document.getElementById('bookFormCard').scrollIntoView({behavior:'smooth', block:'start'});
   });
 });
 
 document.getElementById('langSwitchBtn').addEventListener('click', function() {
-  var picker = document.querySelector('.lang-picker-btn');
-  if (picker) picker.click();
-});
-
-document.addEventListener('talkserve:lang', function (event) {
-  applyBookLang(event.detail && event.detail.lang);
-  showBookForm();
+  const current = document.getElementById('htmlRoot').lang === 'es' ? 'en' : 'es';
+  applyBookLang(current);
 });
 
 // ---- Real live booking: n8n production webhooks (real Google Calendar backend) ----
@@ -474,8 +430,7 @@ let currentTimezone = null;
 let currentSlots = [];
 
 function getLang() {
-  if (window.TalkServeI18n && TalkServeI18n.current()) return TalkServeI18n.current();
-  return document.documentElement.lang || 'en';
+  return document.getElementById('htmlRoot').lang === 'es' ? 'es' : 'en';
 }
 
 function escapeHtml(str) {
@@ -517,8 +472,7 @@ async function postJSON(url, body, timeoutMs) {
 
 function formatSlotLabels(isoStart, timezone, lang) {
   const d = new Date(isoStart);
-  var locale = lang || 'en';
-  try { new Intl.DateTimeFormat(locale); } catch (err) { locale = 'en'; }
+  const locale = lang === 'es' ? 'es-ES' : 'en-US';
   const dateLabel = new Intl.DateTimeFormat(locale, { timeZone: timezone, weekday: 'long', month: 'long', day: 'numeric' }).format(d);
   // Some locales (e.g. es-ES "a. m.") render the AM/PM marker with a trailing
   // period, which collides with our own sentence-ending period in the
@@ -533,13 +487,13 @@ const CALL_FALLBACK_HTML = '<div class="book-success-calls">' +
   '</div>';
 
 function showSlotsLoading() {
-  const dict = bookDict();
+  const dict = BOOK_I18N[getLang()];
   document.getElementById('slotsBody').innerHTML =
     '<div class="slots-status"><div class="slots-spinner"></div>' + escapeHtml(dict.slotsLoading) + '</div>';
 }
 
 function showSlotsError() {
-  const dict = bookDict();
+  const dict = BOOK_I18N[getLang()];
   document.getElementById('slotsBody').innerHTML =
     '<div class="slots-notice slots-notice-error"><strong>' + escapeHtml(dict.slotsErrorTitle) + '</strong></div>' +
     '<p style="color:var(--muted);font-size:0.9rem;text-align:center;margin-bottom:1rem;">' + escapeHtml(dict.slotsErrorBody) + '</p>' +
@@ -550,7 +504,7 @@ function showSlotsError() {
 }
 
 function showSlotsEmpty() {
-  const dict = bookDict();
+  const dict = BOOK_I18N[getLang()];
   document.getElementById('slotsBody').innerHTML =
     '<div class="slots-notice"><strong>' + escapeHtml(dict.slotsEmptyTitle) + '</strong></div>' +
     '<p style="color:var(--muted);font-size:0.9rem;text-align:center;margin-bottom:1rem;">' + escapeHtml(dict.slotsEmptyBody) + '</p>' +
@@ -559,7 +513,7 @@ function showSlotsEmpty() {
 
 function renderSlots(data) {
   const lang = getLang();
-  const dict = bookDict(lang);
+  const dict = BOOK_I18N[lang];
   currentTimezone = data.timezone;
   currentSlots = data.slots || [];
   if (!currentSlots.length) { showSlotsEmpty(); return; }
@@ -609,13 +563,13 @@ async function fetchAvailability() {
 }
 
 async function showSlotTakenAndRefresh() {
-  const dict = bookDict();
+  const dict = BOOK_I18N[getLang()];
   await fetchAvailability();
   document.getElementById('slotsBody').insertAdjacentHTML('afterbegin', '<div class="slots-notice slots-notice-error">' + escapeHtml(dict.slotsTaken) + '</div>');
 }
 
 function showSlotsConfirmError() {
-  const dict = bookDict();
+  const dict = BOOK_I18N[getLang()];
   const status = document.getElementById('slotsConfirmingStatus');
   if (status) status.remove();
   document.getElementById('slotsBody').insertAdjacentHTML('afterbegin',
@@ -627,7 +581,7 @@ function showSlotsConfirmError() {
 
 function showConfirmed(data) {
   const lang = getLang();
-  const dict = bookDict(lang);
+  const dict = BOOK_I18N[lang];
   const bodyText = dict.confirmedBody.replace('{date}', data.date || '').replace('{time}', data.time || '');
   const refText = dict.confirmRef.replace('{id}', data.bookingId || '');
   const meetHtml = data.meetLink
@@ -648,7 +602,7 @@ function showConfirmed(data) {
 
 async function selectSlot(slot) {
   const lang = getLang();
-  const dict = bookDict(lang);
+  const dict = BOOK_I18N[lang];
   document.querySelectorAll('#slotsBody .slot-btn').forEach(function (b) { b.disabled = true; });
   document.getElementById('slotsBody').insertAdjacentHTML('afterbegin',
     '<div class="slots-status" id="slotsConfirmingStatus"><div class="slots-spinner"></div>' + escapeHtml(dict.slotsConfirming) + '</div>');
@@ -688,7 +642,7 @@ document.getElementById('slotsEditBtn').addEventListener('click', function () {
 document.getElementById('bookForm').addEventListener('submit', function (e) {
   e.preventDefault();
   const lang = getLang();
-  const dict = bookDict(lang);
+  const dict = BOOK_I18N[lang];
   const form = this;
 
   if (!form.reportValidity()) return;
@@ -734,8 +688,5 @@ document.getElementById('bookForm').addEventListener('submit', function (e) {
 applyBookLang('en');
 </script>
 
-<script src="/assets/site-config.js"></script>
-<script src="/assets/site.js"></script>
-<script src="/assets/i18n.js"></script>
 </body>
 </html>

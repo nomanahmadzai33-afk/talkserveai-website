@@ -3,58 +3,47 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<link rel="canonical" href="https://talkserveai.net/about"/>
 <title>Our Story — TalkServe AI</title>
 <meta name="description" content="Why TalkServe AI exists, and who's building it — the story behind the AI receptionist for restaurants."/>
 <meta property="og:type" content="website"/>
-<meta property="og:locale" content="en_US"/>
-<meta property="og:site_name" content="TalkServe AI"/>
 <meta property="og:title" content="Our Story — TalkServe AI"/>
 <meta property="og:description" content="Why TalkServe AI exists, and who's building it — the story behind the AI receptionist for restaurants."/>
 <meta property="og:url" content="https://talkserveai.net/about"/>
-<meta property="og:image" content="https://talkserveai.net/assets/og-image.png"/>
-<meta property="og:image:width" content="1200"/>
-<meta property="og:image:height" content="630"/>
+<meta property="og:image" content="https://talkserveai.net/og-image.png"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Our Story — TalkServe AI"/>
 <meta name="twitter:description" content="Why TalkServe AI exists, and who's building it — the story behind the AI receptionist for restaurants."/>
-<meta name="twitter:image" content="https://talkserveai.net/assets/og-image.png"/>
-<link rel="icon" href="/favicon.ico" sizes="any"/>
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙</text></svg>"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/assets/site.css"/>
-<script src="/assets/lang-resolve.js"></script>
-<script src="/assets/i18n-boot.js"></script>
 </head>
 <body>
 
 <!-- NAV -->
 <nav>
-  <a href="/" class="nav-logo"><img src="/assets/logo.svg" alt="" width="22" height="22"/> TalkServe AI</a>
+  <a href="/" class="nav-logo">🎙 TalkServe AI</a>
   <ul class="nav-links" id="navLinks">
-    <li><a href="/about" data-i18n="nav.about">Our Story</a></li>
-    <li><a href="/#features" data-i18n="nav.features">Features</a></li>
-    <li><a href="/partners" data-i18n="nav.partners">Case Studies</a></li>
-    <li><a href="/integrations" data-i18n="nav.integrations">Integrations</a></li>
-    <li><a href="/#demo" data-i18n="nav.demo">Live Demo</a></li>
-    <li class="nav-lang" aria-label="Language"><a href="/" class="lang-link" hreflang="en" lang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/?lang=es" class="lang-link" hreflang="es" lang="es">ES</a></li>
-    <li><a href="/book" class="nav-cta" data-i18n="nav.book">Book a Demo</a></li>
+    <li><a href="/about">Our Story</a></li>
+    <li><a href="/#features">Features</a></li>
+    <li><a href="/partners">Case Studies</a></li>
+    <li><a href="/integrations">Integrations</a></li>
+    <li><a href="/#demo">Live Demo</a></li>
+    <li><a href="#" onclick="openContactModal('Book a Demo');return false;" class="nav-cta">Book a Demo</a></li>
   </ul>
-  <span class="nav-badge" data-i18n="nav.badge">Live in Houston &amp; Madrid</span>
+  <span class="nav-badge">Live in Houston &amp; Madrid</span>
   <div class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">
     <span></span><span></span><span></span>
   </div>
 </nav>
 
 <section class="subpage-hero">
-  <div class="section-label" data-i18n="nav.about">Our Story</div>
-  <h2 class="section-title" data-i18n-html="about.titleHtml">Built by someone who's <em>worked the floor</em></h2>
+  <div class="section-label">Our Story</div>
+  <h2 class="section-title">Built by someone who's <em>worked the floor</em></h2>
 </section>
 
 <div class="story-wrap">
-  <p data-i18n-html="about.p1Html">TalkServe AI wasn't built in a boardroom. It was built by <strong>Noman Ahmadzai</strong>, a waiter working the floor at a restaurant in La Moraleja, Alcobendas, in Madrid.</p>
+  <p>TalkServe AI wasn't built in a boardroom. It was built by <strong>Noman Ahmadzai</strong>, a waiter working the floor at a restaurant in La Moraleja, Alcobendas, in Madrid.</p>
 
   <p>Working service means watching the same problem happen night after night: the phone rings during the dinner rush, every hand is full, and nobody can get to it. The call goes to voicemail — or nowhere. That's a reservation gone, sometimes a regular who doesn't call back. It's not a hypothetical for Noman — it's what he sees from the floor, shift after shift.</p>
 
@@ -79,30 +68,27 @@
     </div>
   </div>
 
-  <p data-i18n-html="about.p5Html">If you run a restaurant and you've ever lost a booking to a phone nobody could answer, that's exactly who this was built for. <a href="/book" data-i18n="nav.book">Book a Demo</a> and Noman will walk you through it himself.</p>
+  <p>If you run a restaurant and you've ever lost a booking to a phone nobody could answer, that's exactly who this was built for. <a href="#" onclick="openContactModal('Book a Demo');return false;" style="color:var(--gold);">Book a Demo</a> and Noman will walk you through it himself.</p>
 </div>
 
 <!-- FOOTER -->
 <footer>
   <div>
-    <div class="footer-brand"><img src="/assets/logo.svg" alt="" width="22" height="22"/> TalkServe AI</div>
-    <p class="footer-desc" data-i18n="foot.desc">Intelligent AI receptionists and chatbots for restaurants and small businesses. Available 24/7. Setup in under a day.</p>
+    <div class="footer-brand">🎙 TalkServe AI</div>
+    <p class="footer-desc">Intelligent AI receptionists and chatbots for restaurants and small businesses. Available 24/7. Setup in under a day.</p>
   </div>
   <div class="footer-col">
     <h4>Services</h4>
     <a href="/#features">AI Phone Receptionist</a>
     <a href="/#features">WhatsApp Chatbot</a>
     <a href="/#features">Email Auto-Reply</a>
-    <a href="/integrations" data-i18n="nav.integrations">Integrations</a>
+    <a href="/integrations">Integrations</a>
   </div>
   <div class="footer-col">
     <h4>Company</h4>
-    <a href="/about" data-i18n="nav.about">Our Story</a>
-    <a href="/partners" data-i18n="nav.partners">Case Studies</a>
+    <a href="/about">Our Story</a>
+    <a href="/partners">Case Studies</a>
     <a href="/trust">Trust &amp; Privacy</a>
-    <a href="/privacy">Privacy Policy</a>
-    <a href="/terms">Terms</a>
-    <a href="/aviso-legal">Aviso legal</a>
     <a href="mailto:hello@talkserveai.net">Contact Us</a>
   </div>
   <div class="footer-col">
@@ -113,9 +99,8 @@
   </div>
 </footer>
 <div class="footer-bottom">
-  <p class="ai-disclosure" data-i18n="foot.disclosure">TalkServe assistants are AI systems. On a call or message, the assistant tells the guest they are speaking with the restaurant's virtual assistant, unless that is already clear from the context.</p>
   © 2026 TalkServe AI. All rights reserved. Built with ❤️ for the hospitality industry.<br/>
-  Built by <a href="https://noman-portfolio-production.up.railway.app" style="color:var(--gold);text-decoration:none;">Noman Ahmadzai</a> · Madrid, Spain
+  Built by <a href="https://noman-portfolio-rose.vercel.app" style="color:var(--gold);text-decoration:none;">Noman Ahmadzai</a> · Madrid, Spain
 </div>
 
 <!-- CONTACT FORM MODAL -->
@@ -231,9 +216,6 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 </script>
 
-<script src="/assets/site-config.js"></script>
-<script src="/assets/site.js"></script>
-<script src="/assets/i18n.js"></script>
 </body>
 </html>
 
