@@ -1,0 +1,8 @@
+# robots.txt for https://talkserveai.net
+# /api/ is the demo chat backend (POST only) and has no pages worth indexing.
+
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://talkserveai.net/sitemap.xml

@@ -3,17 +3,25 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<link rel="canonical" href="https://talkserveai.net/book"/>
 <title>Book a Demo — TalkServe AI</title>
 <meta name="description" content="Book a free demo of TalkServe AI — the AI receptionist for restaurants. Available in English and Spanish. We'll reach out within 24 hours."/>
 <meta property="og:type" content="website"/>
+<meta property="og:locale" content="en_US"/>
+<meta property="og:site_name" content="TalkServe AI"/>
 <meta property="og:title" content="Book a Demo — TalkServe AI"/>
 <meta property="og:description" content="Tell us about your restaurant. We'll reach out within 24 hours to set up your AI receptionist — voice, WhatsApp, and email."/>
 <meta property="og:url" content="https://talkserveai.net/book"/>
 <meta property="og:image" content="https://talkserveai.net/assets/og-image.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Book a Demo — TalkServe AI"/>
 <meta name="twitter:description" content="Book a free demo of TalkServe AI. English &amp; Español. We reply within 24 hours."/>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙</text></svg>"/>
+<meta name="twitter:image" content="https://talkserveai.net/assets/og-image.png"/>
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/assets/site.css"/>
@@ -44,14 +52,15 @@
 
 <!-- NAV -->
 <nav>
-  <a href="/" class="nav-logo">🎙 TalkServe AI</a>
+  <a href="/" class="nav-logo"><img src="/assets/logo.svg" alt="" width="22" height="22"/> TalkServe AI</a>
   <ul class="nav-links" id="navLinks">
     <li><a href="/about">Our Story</a></li>
     <li><a href="/#features">Features</a></li>
     <li><a href="/partners">Case Studies</a></li>
     <li><a href="/integrations">Integrations</a></li>
     <li><a href="/#demo">Live Demo</a></li>
-    <li><a href="#" onclick="openContactModal('Book a Demo');return false;" class="nav-cta">Book a Demo</a></li>
+    <li class="nav-lang" aria-label="Language"><a href="/" class="lang-link" hreflang="en" lang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/es" class="lang-link" hreflang="es" lang="es">ES</a></li>
+    <li><a href="/book" class="nav-cta">Book a Demo</a></li>
   </ul>
   <span class="nav-badge">Live in Houston &amp; Madrid</span>
   <div class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">
@@ -62,7 +71,7 @@
 <section class="subpage-hero">
   <div class="section-label" data-i18n="label">BOOK A DEMO</div>
   <h2 class="section-title" data-i18n="title">Never Miss <em>Another Call</em></h2>
-  <p data-i18n="sub">Tell us about your restaurant. We'll reach out within 24 hours to set up your AI receptionist — voice, WhatsApp and email, live in days.</p>
+  <p data-i18n="sub">Tell us about your restaurant. We'll reach out within 24 hours. A typical setup is live within 24 hours after we have your menu, hours and reservation rules.</p>
 </section>
 
 <div class="book-wrap" id="bookWrap">
@@ -146,8 +155,8 @@
   <div class="book-form-card book-success" id="bookSuccess" style="display:none;">
     <div id="bookSuccessBody">
       <div class="success-icon">🎉</div>
-      <h4 data-i18n="successTitle">You're on the list!</h4>
-      <p data-i18n="successBody">Thanks — we've received your details and will reach out within 24 hours to schedule your setup call.</p>
+      <h4 data-i18n="successTitle">Request received</h4>
+      <p data-i18n="successBody">Thanks. We've received your details and will reach out within 24 hours.</p>
       <p class="book-success-note" data-i18n="successNote">Prefer to talk right now? Call one of our live AI agents:</p>
       <div class="book-success-calls">
         <a href="tel:+18324301032" class="btn-outline">🇺🇸 Houston — (832) 430-1032</a>
@@ -161,7 +170,7 @@
 
 <footer>
   <div>
-    <div class="footer-brand">🎙 TalkServe AI</div>
+    <div class="footer-brand"><img src="/assets/logo.svg" alt="" width="22" height="22"/> TalkServe AI</div>
     <p class="footer-desc">Intelligent AI receptionists and chatbots for restaurants and small businesses. Available 24/7. Setup in under a day.</p>
   </div>
   <div class="footer-col">
@@ -176,6 +185,9 @@
     <a href="/about">Our Story</a>
     <a href="/partners">Case Studies</a>
     <a href="/trust">Trust &amp; Privacy</a>
+    <a href="/privacy">Privacy Policy</a>
+    <a href="/terms">Terms</a>
+    <a href="/aviso-legal">Aviso legal</a>
     <a href="mailto:hello@talkserveai.net">Contact Us</a>
   </div>
   <div class="footer-col">
@@ -185,7 +197,8 @@
     <a href="https://www.linkedin.com/in/noman-ahmadzai-798744204/">LinkedIn</a>
   </div>
 </footer>
-<div class="footer-bottom">© 2026 TalkServe AI. All rights reserved.</div>
+<div class="footer-bottom">
+  <p class="ai-disclosure">TalkServe assistants are AI systems. On a call or message, the assistant tells the guest they are speaking with the restaurant's virtual assistant, unless that is already clear from the context.</p>© 2026 TalkServe AI. All rights reserved.</div>
 
 <!-- CONTACT FORM MODAL (shared, for nav "Book a Demo" consistency with rest of site) -->
 <div class="contact-modal" id="contactModal">
@@ -305,7 +318,7 @@ const BOOK_I18N = {
   en: {
     label: 'BOOK A DEMO',
     title: 'Never Miss <em>Another Call</em>',
-    sub: "Tell us about your restaurant. We'll reach out within 24 hours to set up your AI receptionist — voice, WhatsApp and email, live in days.",
+    sub: "Tell us about your restaurant. We'll reach out within 24 hours. A typical setup is live within 24 hours after we have your menu, hours and reservation rules.",
     langPrompt: 'Choose your language to continue',
     formTitle: 'Tell us about your restaurant',
     formSub: "We'll reach out within 24 hours to schedule your setup call.",
@@ -320,8 +333,8 @@ const BOOK_I18N = {
     submit: 'See Available Times →',
     sending: 'Finding available times...',
     error: 'Something went wrong — please try again, or email hello@talkserveai.net',
-    successTitle: "You're on the list! 🎉",
-    successBody: "Thanks — we've received your details and will reach out within 24 hours to schedule your setup call.",
+    successTitle: "Request received",
+    successBody: "Thanks. We've received your details and will reach out within 24 hours.",
     successNote: 'Prefer to talk right now? Call one of our live AI agents:',
     finePrint: 'Every setup call is confirmed personally by our team — never scheduled automatically.',
     switchTo: '🇪🇸 Español',
@@ -347,7 +360,7 @@ const BOOK_I18N = {
   es: {
     label: 'RESERVA UNA DEMO',
     title: 'No Vuelvas a <em>Perder Una Llamada</em>',
-    sub: 'Cuéntanos sobre tu restaurante. Te contactaremos en menos de 24 horas para configurar tu recepcionista de IA — voz, WhatsApp y email, en funcionamiento en días.',
+    sub: 'Cuéntanos sobre tu restaurante. Te contactaremos en menos de 24 horas. La puesta en marcha habitual es en 24 horas, cuando ya tenemos la carta, los horarios y las normas de reserva.',
     langPrompt: 'Elige tu idioma para continuar',
     formTitle: 'Cuéntanos sobre tu restaurante',
     formSub: 'Te contactaremos en menos de 24 horas para agendar tu llamada de configuración.',
@@ -362,7 +375,7 @@ const BOOK_I18N = {
     submit: 'Ver Horarios Disponibles →',
     sending: 'Buscando horarios disponibles...',
     error: 'Algo salió mal — inténtalo de nuevo o escribe a hello@talkserveai.net',
-    successTitle: '¡Ya estás en la lista! 🎉',
+    successTitle: 'Solicitud recibida',
     successBody: 'Gracias — hemos recibido tus datos y te contactaremos en menos de 24 horas para agendar tu llamada.',
     successNote: '¿Prefieres hablar ahora? Llama a uno de nuestros agentes de IA en vivo:',
     finePrint: 'Cada llamada de configuración la confirma personalmente nuestro equipo — nunca se agenda de forma automática.',
@@ -688,5 +701,7 @@ document.getElementById('bookForm').addEventListener('submit', function (e) {
 applyBookLang('en');
 </script>
 
+<script src="/assets/site-config.js"></script>
+<script src="/assets/site.js"></script>
 </body>
 </html>
