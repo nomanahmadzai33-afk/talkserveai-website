@@ -1,5 +1,12 @@
 {
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/es",
+      "destination": "/?lang=es",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/es/aviso-legal",

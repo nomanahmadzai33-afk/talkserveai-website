@@ -7,7 +7,30 @@
 <meta name="description" content="TalkServe AI answers restaurant calls and WhatsApp messages, takes reservations and handles routine questions 24/7. Live in Houston and Madrid. Typical setup in 24 hours."/>
 <link rel="canonical" href="https://talkserveai.net/"/>
 <link rel="alternate" hreflang="en" href="https://talkserveai.net/"/>
-<link rel="alternate" hreflang="es" href="https://talkserveai.net/es"/>
+<link rel="alternate" hreflang="es" href="https://talkserveai.net/?lang=es"/>
+<link rel="alternate" hreflang="fa-AF" href="https://talkserveai.net/?lang=fa-AF"/>
+<link rel="alternate" hreflang="ps" href="https://talkserveai.net/?lang=ps"/>
+<link rel="alternate" hreflang="ru" href="https://talkserveai.net/?lang=ru"/>
+<link rel="alternate" hreflang="ur" href="https://talkserveai.net/?lang=ur"/>
+<link rel="alternate" hreflang="hi" href="https://talkserveai.net/?lang=hi"/>
+<link rel="alternate" hreflang="zh-Hans" href="https://talkserveai.net/?lang=zh-CN"/>
+<link rel="alternate" hreflang="zh-Hant" href="https://talkserveai.net/?lang=zh-TW"/>
+<link rel="alternate" hreflang="ar" href="https://talkserveai.net/?lang=ar"/>
+<link rel="alternate" hreflang="fr" href="https://talkserveai.net/?lang=fr"/>
+<link rel="alternate" hreflang="de" href="https://talkserveai.net/?lang=de"/>
+<link rel="alternate" hreflang="it" href="https://talkserveai.net/?lang=it"/>
+<link rel="alternate" hreflang="pt" href="https://talkserveai.net/?lang=pt"/>
+<link rel="alternate" hreflang="fa" href="https://talkserveai.net/?lang=fa"/>
+<link rel="alternate" hreflang="tr" href="https://talkserveai.net/?lang=tr"/>
+<link rel="alternate" hreflang="ja" href="https://talkserveai.net/?lang=ja"/>
+<link rel="alternate" hreflang="ko" href="https://talkserveai.net/?lang=ko"/>
+<link rel="alternate" hreflang="nl" href="https://talkserveai.net/?lang=nl"/>
+<link rel="alternate" hreflang="pl" href="https://talkserveai.net/?lang=pl"/>
+<link rel="alternate" hreflang="uk" href="https://talkserveai.net/?lang=uk"/>
+<link rel="alternate" hreflang="vi" href="https://talkserveai.net/?lang=vi"/>
+<link rel="alternate" hreflang="th" href="https://talkserveai.net/?lang=th"/>
+<link rel="alternate" hreflang="id" href="https://talkserveai.net/?lang=id"/>
+<link rel="alternate" hreflang="ms" href="https://talkserveai.net/?lang=ms"/>
 <link rel="alternate" hreflang="x-default" href="https://talkserveai.net/"/>
 <meta property="og:type" content="website"/>
 <meta property="og:locale" content="en_US"/>
@@ -28,6 +51,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="/assets/site.css"/>
+<script src="/assets/lang-resolve.js"></script>
+<script src="/assets/i18n-boot.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -140,17 +165,17 @@
 <nav>
   <a href="/" class="nav-logo"><img src="/assets/logo.svg" alt="" width="22" height="22"/> TalkServe AI</a>
   <ul class="nav-links" id="navLinks">
-    <li><a href="/about">Our Story</a></li>
-    <li><a href="#features">Features</a></li>
-    <li><a href="#how">How It Works</a></li>
-    <li><a href="/partners">Case Studies</a></li>
-    <li><a href="/integrations">Integrations</a></li>
-    <li><a href="#demo">Live Demo</a></li>
-    <li><a href="#faq">FAQ</a></li>
-    <li class="nav-lang" aria-label="Language"><a href="/" class="lang-link" hreflang="en" lang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/es" class="lang-link" hreflang="es" lang="es">ES</a></li>
-    <li><a href="/book" class="nav-cta">Book a Demo</a></li>
+    <li><a href="/about" data-i18n="nav.about">Our Story</a></li>
+    <li><a href="#features" data-i18n="nav.features">Features</a></li>
+    <li><a href="#how" data-i18n="nav.how">How It Works</a></li>
+    <li><a href="/partners" data-i18n="nav.partners">Case Studies</a></li>
+    <li><a href="/integrations" data-i18n="nav.integrations">Integrations</a></li>
+    <li><a href="#demo" data-i18n="nav.demo">Live Demo</a></li>
+    <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+    <li class="nav-lang" aria-label="Language"><a href="/" class="lang-link" hreflang="en" lang="en" aria-current="page">EN</a><span aria-hidden="true">|</span><a href="/?lang=es" class="lang-link" hreflang="es" lang="es">ES</a></li>
+    <li><a href="/book" class="nav-cta" data-i18n="nav.book">Book a Demo</a></li>
   </ul>
-  <span class="nav-badge">Live in Houston &amp; Madrid</span>
+  <span class="nav-badge" data-i18n="nav.badge">Live in Houston &amp; Madrid</span>
   <div class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">
     <span></span><span></span><span></span>
   </div>
@@ -161,7 +186,7 @@
   <div class="hero-inner">
     <div class="hero-left">
       <div class="hero-badge">Live and answering calls right now</div>
-      <h1>Never Miss a Call.<br/><em>Never Lose</em> a Customer.</h1>
+      <h1 data-i18n-html="hero.titleHtml">Never Miss a Call.<br/><em>Never Lose</em> a Customer.</h1>
       <p class="hero-sub">TalkServe AI deploys intelligent receptionists and chatbots that handle reservations, food orders, and customer queries — 24 hours a day, 7 days a week.</p>
       <div class="hero-btns">
         <a href="/book" class="btn-gold">Book a free demo</a>
@@ -240,7 +265,7 @@
 <section class="pad" id="problems">
   <div class="fade">
     <div class="section-label">The Problem</div>
-    <h2 class="section-title">Every unanswered call can be an <em>empty table</em></h2>
+    <h2 class="section-title" data-i18n-html="prob.titleHtml">Every unanswered call can be an <em>empty table</em></h2>
     <p style="color:var(--muted);font-size:1rem;">During service the phone rings while every hand is full. The guest who cannot get through usually calls the next restaurant.</p>
   </div>
   <div class="problems-grid">
@@ -267,11 +292,56 @@
   </div>
 </section>
 
+
+<!-- MISSED-CALL ESTIMATOR -->
+<!-- CONFIRM with Noman: slider defaults are owner-editable assumptions, not TalkServe statistics. -->
+<section class="pad" id="estimator">
+  <div class="fade">
+    <div class="section-label" data-i18n="calc.label">Your numbers</div>
+    <h2 class="section-title" data-i18n-html="calc.titleHtml">What missed calls <em>might cost</em></h2>
+    <p style="color:var(--muted);" data-i18n="calc.intro">Move the sliders. The starting numbers are assumptions for you to edit, not TalkServe statistics.</p>
+  </div>
+  <form class="calc" id="missedCalc" onsubmit="return false;">
+    <div class="calc-row">
+      <div>
+        <label for="calcMissed" data-i18n="calc.missed">Missed calls per day</label>
+        <input id="calcMissed" type="range" min="0" max="40" value="8"/>
+      </div>
+      <input id="calcMissedNum" type="number" min="0" max="40" value="8" inputmode="numeric" aria-label="Missed calls per day"/>
+    </div>
+    <div class="calc-row">
+      <div>
+        <label for="calcValue" data-i18n="calc.value">Average booking value (€)</label>
+        <input id="calcValue" type="range" min="10" max="300" value="60"/>
+      </div>
+      <input id="calcValueNum" type="number" min="10" max="300" value="60" inputmode="numeric" aria-label="Average booking value"/>
+    </div>
+    <div class="calc-row">
+      <div>
+        <label for="calcDays" data-i18n="calc.days">Days open per month</label>
+        <input id="calcDays" type="range" min="1" max="31" value="26"/>
+      </div>
+      <input id="calcDaysNum" type="number" min="1" max="31" value="26" inputmode="numeric" aria-label="Days open per month"/>
+    </div>
+    <div class="calc-row">
+      <div>
+        <label for="calcRate" data-i18n="calc.rate">Share of missed callers who would have booked (%)</label>
+        <input id="calcRate" type="range" min="5" max="60" value="25"/>
+      </div>
+      <input id="calcRateNum" type="number" min="5" max="60" value="25" inputmode="numeric" aria-label="Booking share percent"/>
+    </div>
+    <p class="calc-result" id="calcResult" aria-live="polite">Estimated revenue at risk: €3,120 / month</p>
+    <p class="calc-sub" id="calcSub">About 8.9× the Starter price (from €350/mo)</p>
+    <p class="calc-disclaimer" data-i18n="calc.disclaimer">An estimate from the numbers you entered — not a forecast or guarantee. Your restaurant's results will differ.</p>
+    <a class="btn-gold" href="/book" data-i18n="calc.cta">Check this against your call log — book a free 15-min call</a>
+  </form>
+</section>
+
 <!-- FEATURES -->
 <section class="pad" id="features">
   <div class="fade">
     <div class="section-label">What We Do</div>
-    <h2 class="section-title">Three channels. One assistant. <em>A person when it matters.</em></h2>
+    <h2 class="section-title" data-i18n-html="feat.titleHtml">Three channels. One assistant. <em>A person when it matters.</em></h2>
   </div>
   <div class="features-grid">
     <div class="feature-card">
@@ -313,11 +383,38 @@
   </div>
 </section>
 
+
+<!-- CALL FLOW SIMULATOR -->
+<!-- CONFIRM with Noman: WhatsApp copy says "requested", not "confirmed", until a live availability check exists. -->
+<section class="pad" id="simulator">
+  <div class="fade">
+    <div class="section-label" data-i18n="sim.label">Before you call</div>
+    <h2 class="section-title" data-i18n-html="sim.titleHtml">See a call <em>before you hear one</em></h2>
+  </div>
+  <div class="sim-tabs" role="tablist" aria-label="Sample calls">
+    <button type="button" role="tab" data-sim="res" aria-selected="true" data-i18n="sim.tab.res">Reservation</button>
+    <button type="button" role="tab" data-sim="rush" aria-selected="false" tabindex="-1" data-i18n="sim.tab.rush">Rush hour &amp; languages</button>
+    <button type="button" role="tab" data-sim="menu" aria-selected="false" tabindex="-1" data-i18n="sim.tab.menu">Takeaway, menu, allergens</button>
+    <button type="button" role="tab" data-sim="wa" aria-selected="false" tabindex="-1" data-i18n="sim.tab.wa">WhatsApp confirmation</button>
+  </div>
+  <p class="sim-sample" data-i18n="sim.sample">Sample dialogue written to show the flow — not a recording of a real caller.</p>
+  <div id="simStage">
+    <div class="sim-layout">
+      <div class="sim-thread">
+        <div class="msg msg-user">Table for 4 tomorrow at 9?</div>
+        <div class="msg msg-ai">Welcome. I'm the virtual assistant. Tomorrow at 21:00 for 4 — may I have a name and a phone number?</div>
+        <div class="msg msg-ai">Noted. I'll send a WhatsApp to say the table is requested.</div>
+      </div>
+      <aside class="sim-team"><h3>What your team gets</h3><p>Reservation request · 4 guests · 21:00 · sent to the dashboard.</p></aside>
+    </div>
+  </div>
+</section>
+
 <!-- HOW IT WORKS -->
 <section class="pad" id="how">
   <div class="fade">
-    <div class="section-label">How It Works</div>
-    <h2 class="section-title">Up and running <em>in 24 hours</em></h2>
+    <div class="section-label" data-i18n="nav.how">How It Works</div>
+    <h2 class="section-title" data-i18n-html="how.titleHtml">Up and running <em>in 24 hours</em></h2>
   </div>
   <div class="steps">
     <div class="step">
@@ -329,6 +426,7 @@
       <div class="step-num">02</div>
       <div class="step-title">We Set Up Your AI</div>
       <p class="step-desc">We connect your phone number, WhatsApp, and email to the AI system. No technical work needed on your end.</p>
+      <p class="step-desc" data-i18n="how.2.note">Your existing number can be forwarded. If nobody on your team can take a handoff, the assistant keeps the request.</p>
     </div>
     <div class="step">
       <div class="step-num">03</div>
@@ -344,10 +442,12 @@
 </section>
 
 <!-- CASE STUDIES -->
+<!-- Dormant quote slot: render a real, permissioned owner quote here only after Noman approves the wording. Do not invent one. -->
+<!-- CONFIRM with Noman: SevenRooms connection, requested vs confirmed WhatsApp wording, call retention, whether demo lines are recorded, Du Liban call stats, any Growth price, and the exact handoff mechanics. -->
 <section class="pad" id="case-studies">
   <div class="fade">
     <div class="section-label">Live Restaurants</div>
-    <h2 class="section-title">Two restaurants. <em>Live phone lines.</em></h2>
+    <h2 class="section-title" data-i18n-html="case.titleHtml">Two restaurants. <em>Live phone lines.</em></h2>
     <p style="color:var(--muted);">TalkServe AI is already answering real calls for two restaurants, in Houston and Madrid. Call the lines and hear them.</p>
   </div>
   <div class="case-grid">
@@ -378,11 +478,40 @@
   </div>
 </section>
 
+
+<!-- DASHBOARD PREVIEW -->
+<section class="pad" id="dashboard-preview">
+  <div class="fade">
+    <div class="section-label" data-i18n="dash.label">After each call</div>
+    <h2 class="section-title" data-i18n-html="dash.titleHtml">A dashboard your team <em>can actually use</em></h2>
+    <p class="dash-note" data-i18n="dash.note">Interface preview with sample data. Not a live restaurant.</p>
+  </div>
+  <div class="dash-layout">
+    <div class="dash-card" aria-hidden="false">
+      <div class="dash-head">
+        <span data-i18n="dash.col.guest">Guest</span>
+        <span data-i18n="dash.col.lang">Language</span>
+        <span data-i18n="dash.col.time">Time</span>
+        <span data-i18n="dash.col.outcome">Outcome</span>
+      </div>
+      <div class="dash-row"><span data-i18n="dash.g1">Guest A</span><span data-i18n="dash.l1">Spanish</span><span class="num-ltr">21:04</span><span data-i18n="dash.o1">Reservation request</span></div>
+      <div class="dash-row"><span data-i18n="dash.g2">Guest B</span><span data-i18n="dash.l2">English</span><span class="num-ltr">21:11</span><span data-i18n="dash.o2">Question answered</span></div>
+      <div class="dash-row"><span data-i18n="dash.g3">Guest C</span><span data-i18n="dash.l3">Dari</span><span class="num-ltr">21:18</span><span data-i18n="dash.o3">Handed to the team</span></div>
+    </div>
+    <ul class="investment-features">
+      <li data-i18n="dash.b1">A transcript and a short summary of every call</li>
+      <li data-i18n="dash.b2">A reservations list you can export</li>
+      <li data-i18n="dash.b3">Handoff notes for the people on the floor</li>
+      <li data-i18n="dash.b4">A monthly report, included with Starter</li>
+    </ul>
+  </div>
+</section>
+
 <!-- DEMO -->
 <section class="pad" id="demo">
   <div class="fade">
-    <div class="section-label">Live Demo</div>
-    <h2 class="section-title">Hear it <em>for yourself</em></h2>
+    <div class="section-label" data-i18n="nav.demo">Live Demo</div>
+    <h2 class="section-title" data-i18n-html="demo.titleHtml">Hear it <em>for yourself</em></h2>
     <p style="color:var(--muted);">Call one of our live AI agents below. It's real — ask it anything.</p>
   </div>
   <div class="demo-container">
@@ -418,13 +547,21 @@
       </div>
     </div>
   </div>
+
+  <p class="sim-sample" data-i18n="demo.tryLabel" style="text-align:center;margin-top:1.75rem;">What to try on the live lines</p>
+  <div class="try-row" aria-label="What to try">
+    <span class="try-chip" data-i18n="demo.try.1">Book a table for 4 tomorrow at 21:00</span>
+    <span class="try-chip" data-i18n="demo.try.2">Ask what is halal or vegetarian</span>
+    <span class="try-chip" data-i18n="demo.try.3">Switch language mid-call</span>
+    <span class="try-chip" data-i18n="demo.try.4">Ask for a person</span>
+  </div>
 </section>
 
 <!-- PRICING -->
 <section class="pad" id="pricing">
   <div class="fade">
     <div class="section-label">Pricing</div>
-    <h2 class="section-title">Clear plans, <em>month to month</em></h2>
+    <h2 class="section-title" data-i18n-html="price.titleHtml">Clear plans, <em>month to month</em></h2>
     <p style="color:var(--muted);">Starter is from €350 a month for one restaurant. Growth and multi-location are quoted on the demo.</p>
   </div>
   <div class="investment-grid">
@@ -467,6 +604,20 @@
       <a href="/book" class="btn-outline btn-block">Talk about the group</a>
     </div>
   </div>
+  
+  <div class="price-extra">
+    <p data-i18n="price.perLocation">Starter is priced per location, from €350/mo.</p>
+    <p data-i18n="price.notIncluded">Anything not in the list is agreed in the proposal. It is not assumed.</p>
+    <p data-i18n="price.setupLine">The setup fee and VAT are stated in the proposal before you sign.</p>
+    <div class="price-mini">
+      <a href="#how" data-i18n="price.step1">1. Tell us</a>
+      <span aria-hidden="true">·</span>
+      <a href="#how" data-i18n="price.step2">2. Test with you</a>
+      <span aria-hidden="true">·</span>
+      <a href="#how" data-i18n="price.step3">3. Go live</a>
+    </div>
+  </div>
+
   <div class="investment-note">
     <p>Not sure which plan fits? Book a free 15-minute call. We'll tell you honestly what makes sense.</p>
     <a href="/book" class="btn-gold">Book a free demo</a>
@@ -477,7 +628,7 @@
 <section class="pad" id="testimonials" style="background:rgba(255,255,255,0.02);">
   <div style="max-width:1100px;margin:0 auto;">
     <div class="section-label">Where it is live</div>
-    <h2 class="section-title">Two restaurants, <em>two phone lines</em></h2>
+    <h2 class="section-title" data-i18n-html="live.titleHtml">Two restaurants, <em>two phone lines</em></h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;margin-top:2rem;">
       <div style="background:var(--surface);border:1px solid rgba(201,168,76,0.3);border-radius:20px;padding:2rem;">
         <div style="color:var(--gold);font-size:0.8rem;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:0.75rem;">Houston</div>
@@ -500,8 +651,8 @@
 <!-- INTEGRATIONS SECTION -->
 <section class="pad" id="integrations" style="background:var(--bg);">
   <div style="max-width:1100px;margin:0 auto;">
-    <div class="section-label">Integrations</div>
-    <h2 class="section-title">Connects with <em>tools you already use</em></h2>
+    <div class="section-label" data-i18n="nav.integrations">Integrations</div>
+    <h2 class="section-title" data-i18n-html="int.titleHtml">Connects with <em>tools you already use</em></h2>
     <p style="color:var(--muted);margin-bottom:3rem;max-width:600px;">TalkServe AI connects to the phone, WhatsApp, email and calendar tools these restaurants already use.</p>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.25rem;">
       <div style="background:var(--surface);border:1px solid rgba(34,197,94,0.3);border-radius:16px;padding:1.5rem;text-align:center;">
@@ -525,22 +676,33 @@
       <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.5rem;text-align:center;">
         <div style="font-size:2rem;margin-bottom:0.75rem;">&#128231;</div>
         <div style="font-weight:600;font-size:0.9rem;margin-bottom:0.25rem;">Gmail</div>
-        <div style="font-size:0.75rem;color:var(--muted);margin-bottom:0.75rem;">Email Auto-Reply</div>
-        <span style="background:rgba(34,197,94,0.1);color:#22c55e;border:1px solid rgba(34,197,94,0.25);padding:0.15rem 0.5rem;border-radius:20px;font-size:0.7rem;font-weight:600;">&#9679; Live</span>
+        <div style="font-size:0.75rem;color:var(--muted);margin-bottom:0.75rem;" data-i18n="int.email">Email Auto-Reply</div>
+        <span class="badge-via" data-i18n="int.badge.via">Via forwarding</span>
       </div>
       <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.5rem;text-align:center;">
         <div style="font-size:2rem;margin-bottom:0.75rem;">&#128197;</div>
         <div style="font-weight:600;font-size:0.9rem;margin-bottom:0.25rem;">Google Calendar</div>
-        <div style="font-size:0.75rem;color:var(--muted);margin-bottom:0.75rem;">Reservations</div>
-        <span style="background:rgba(34,197,94,0.1);color:#22c55e;border:1px solid rgba(34,197,94,0.25);padding:0.15rem 0.5rem;border-radius:20px;font-size:0.7rem;font-weight:600;">&#9679; Live</span>
+        <div style="font-size:0.75rem;color:var(--muted);margin-bottom:0.75rem;" data-i18n="int.res">Reservations</div>
+        <span class="badge-via" data-i18n="int.badge.via">Via forwarding</span>
       </div>
       <div style="background:var(--surface);border:1px solid rgba(34,197,94,0.3);border-radius:16px;padding:1.5rem;text-align:center;">
         <div style="font-size:2rem;margin-bottom:0.75rem;">&#127869;</div>
         <div style="font-weight:600;font-size:0.9rem;margin-bottom:0.25rem;">SevenRooms</div>
-        <div style="font-size:0.75rem;color:var(--muted);margin-bottom:0.75rem;">Reservations</div>
-        <span style="background:rgba(34,197,94,0.1);color:#22c55e;border:1px solid rgba(34,197,94,0.25);padding:0.15rem 0.5rem;border-radius:20px;font-size:0.7rem;font-weight:600;">&#9679; Live</span>
+        <div style="font-size:0.75rem;color:var(--muted);margin-bottom:0.75rem;" data-i18n="int.res">Reservations</div>
+        <span class="badge-request" data-i18n="int.badge.request">On request</span>
       </div>
     </div>
+
+    <div class="forward" aria-label="Call forwarding">
+      <div class="forward-step" data-i18n="fwd.1">Your number</div>
+      <span class="forward-arrow" aria-hidden="true">→</span>
+      <div class="forward-step" data-i18n="fwd.2">Carrier forwarding</div>
+      <span class="forward-arrow" aria-hidden="true">→</span>
+      <div class="forward-step" data-i18n="fwd.3">TalkServe AI</div>
+      <span class="forward-arrow" aria-hidden="true">→</span>
+      <div class="forward-step" data-i18n="fwd.4">Your team, if a person is needed</div>
+    </div>
+    <p class="int-fine" data-i18n="int.trademark">Brand names are trademarks of their owners. Listing a tool means it can be connected or scoped. It does not mean we are an official partner.</p>
   </div>
 </section>
 
@@ -548,12 +710,12 @@
 <section class="pad" id="roi" style="background:linear-gradient(135deg,rgba(201,168,76,0.04),transparent);">
   <div style="max-width:800px;margin:0 auto;text-align:center;">
     <div class="section-label">The comparison</div>
-    <h2 class="section-title">A person on the phone, <em>and an assistant</em></h2>
+    <h2 class="section-title" data-i18n-html="cmp.titleHtml">A person on the phone, <em>and an assistant</em></h2>
     <p style="color:var(--muted);margin-bottom:3rem;">This is a practical comparison, not a savings guarantee. Your quote is the number on the demo.</p>
     <div class="compare-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;">
       <div style="background:#1a0a0a;border:1px solid rgba(255,80,80,0.2);border-radius:20px;padding:2rem;">
         <div style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em;color:#ff6b6b;margin-bottom:1rem;">One person answering</div>
-        <ul style="list-style:none;margin-top:1.5rem;display:flex;flex-direction:column;gap:0.75rem;text-align:left;">
+        <ul style="list-style:none;margin-top:1.5rem;display:flex;flex-direction:column;gap:0.75rem;text-align:start;">
           <li style="font-size:0.85rem;color:var(--muted);">Works a shift, not the whole night</li>
           <li style="font-size:0.85rem;color:var(--muted);">One conversation at a time</li>
           <li style="font-size:0.85rem;color:var(--muted);">Sick days and holidays</li>
@@ -562,7 +724,7 @@
       </div>
       <div style="background:rgba(201,168,76,0.05);border:1px solid rgba(201,168,76,0.4);border-radius:20px;padding:2rem;">
         <div style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--gold);margin-bottom:1rem;">TalkServe AI</div>
-        <ul style="list-style:none;margin-top:1.5rem;display:flex;flex-direction:column;gap:0.75rem;text-align:left;">
+        <ul style="list-style:none;margin-top:1.5rem;display:flex;flex-direction:column;gap:0.75rem;text-align:start;">
           <li style="font-size:0.85rem;color:var(--muted);">Answers 24 hours, 7 days</li>
           <li style="font-size:0.85rem;color:var(--muted);">Can take overlapping calls</li>
           <li style="font-size:0.85rem;color:var(--muted);">Hands off to your team when needed</li>
@@ -572,45 +734,167 @@
       </div>
     </div>
   </div>
+
+  <div class="matrix-wrap" style="margin-top:3rem;">
+    <table class="matrix">
+      <caption class="sr" style="caption-side:top;text-align:start;color:var(--muted);padding-bottom:0.8rem;" data-i18n="cmp.matrixNote">A practical comparison, not a savings guarantee. Call-centre pricing is described as typical, not a quote.</caption>
+      <thead>
+        <tr>
+          <th scope="col" data-i18n="cmp.col.topic"> </th>
+          <th scope="col">TalkServe AI</th>
+          <th scope="col" data-i18n="cmp.col.vm">Voicemail</th>
+          <th scope="col" data-i18n="cmp.col.host">Extra host</th>
+          <th scope="col" data-i18n="cmp.col.cc">Call centre</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row" data-i18n="cmp.row.busy">Answers while the team is busy</th>
+          <td class="mark-yes" data-i18n="cmp.yes">Yes</td>
+          <td class="mark-no" data-i18n="cmp.no">No</td>
+          <td class="mark-some" data-i18n="cmp.some">Only on shift</td>
+          <td class="mark-yes" data-i18n="cmp.yes">Yes</td>
+        </tr>
+        <tr>
+          <th scope="row" data-i18n="cmp.row.overlap">Overlapping calls</th>
+          <td class="mark-yes" data-i18n="cmp.yes">Yes</td>
+          <td class="mark-no" data-i18n="cmp.no">No</td>
+          <td class="mark-no" data-i18n="cmp.no">No</td>
+          <td class="mark-yes" data-i18n="cmp.yes">Yes</td>
+        </tr>
+        <tr>
+          <th scope="row" data-i18n="cmp.row.night">Works at 03:00</th>
+          <td class="mark-yes" data-i18n="cmp.yes">Yes</td>
+          <td class="mark-some" data-i18n="cmp.records">Records only</td>
+          <td class="mark-no" data-i18n="cmp.no">No</td>
+          <td class="mark-some" data-i18n="cmp.depends">Depends on the contract</td>
+        </tr>
+        <tr>
+          <th scope="row" data-i18n="cmp.row.lang">Several languages</th>
+          <td class="mark-yes" data-i18n="cmp.yes">Yes</td>
+          <td class="mark-no" data-i18n="cmp.no">No</td>
+          <td class="mark-some" data-i18n="cmp.person">Depends on the person</td>
+          <td class="mark-some" data-i18n="cmp.depends">Depends on the contract</td>
+        </tr>
+        <tr>
+          <th scope="row" data-i18n="cmp.row.menu">Knows your menu and rules</th>
+          <td class="mark-yes" data-i18n="cmp.yes">Yes</td>
+          <td class="mark-no" data-i18n="cmp.no">No</td>
+          <td class="mark-yes" data-i18n="cmp.yes">Yes</td>
+          <td class="mark-some" data-i18n="cmp.brief">Only what you brief</td>
+        </tr>
+        <tr>
+          <th scope="row" data-i18n="cmp.row.book">Takes a reservation request</th>
+          <td class="mark-yes" data-i18n="cmp.yes">Yes</td>
+          <td class="mark-no" data-i18n="cmp.no">No</td>
+          <td class="mark-yes" data-i18n="cmp.yes">Yes</td>
+          <td class="mark-some" data-i18n="cmp.scripted">If scripted</td>
+        </tr>
+        <tr>
+          <th scope="row" data-i18n="cmp.row.hand">Hands off to a person</th>
+          <td class="mark-yes" data-i18n="cmp.yes">Yes</td>
+          <td class="mark-no" data-i18n="cmp.no">No</td>
+          <td class="mark-yes" data-i18n="cmp.yes">Yes</td>
+          <td class="mark-yes" data-i18n="cmp.yes">Yes</td>
+        </tr>
+        <tr>
+          <th scope="row" data-i18n="cmp.row.wa">WhatsApp note of the request</th>
+          <td class="mark-yes" data-i18n="cmp.yes">Yes</td>
+          <td class="mark-no" data-i18n="cmp.no">No</td>
+          <td class="mark-some" data-i18n="cmp.ifSend">If they send one</td>
+          <td class="mark-no" data-i18n="cmp.no">No</td>
+        </tr>
+        <tr>
+          <th scope="row" data-i18n="cmp.row.pay">How you pay</th>
+          <td data-i18n="cmp.pay.ts">Starter from €350/mo, month to month</td>
+          <td data-i18n="cmp.pay.vm">No staff wage</td>
+          <td data-i18n="cmp.pay.host">A wage</td>
+          <td data-i18n="cmp.pay.cc">Typically billed per minute or per call</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
 </section>
 
 <!-- FAQ SECTION -->
 <section class="pad" id="faq" style="background:rgba(255,255,255,0.02);">
   <div style="max-width:720px;margin:0 auto;">
-    <div class="section-label" style="text-align:center;">FAQ</div>
+    <div class="section-label" style="text-align:center;" data-i18n="nav.faq">FAQ</div>
     <h2 class="section-title" style="text-align:center;margin-bottom:3rem;">Questions we hear often</h2>
+    
+    <div class="trust-bar" aria-label="Already true on this site">
+      <span data-i18n="trustbar.1">Virtual assistant, clearly identified</span>
+      <span data-i18n="trustbar.2">Month to month</span>
+      <span data-i18n="trustbar.3">Typical setup in 24 hours</span>
+      <span data-i18n="trustbar.4">You keep your number</span>
+      <span data-i18n="trustbar.5">Live in Madrid and Houston</span>
+    </div>
+
     <div style="display:flex;flex-direction:column;gap:1rem;">
       <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
-        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">How quickly can you set up my AI receptionist? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:start;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">How quickly can you set up my AI receptionist? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
         <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">We go live within 24 hours. You send us your menu, hours and restaurant info, we configure the AI, test it thoroughly, and have it answering your calls the next day.</div>
       </div>
       <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
-        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">Do I need to change my existing phone number? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:start;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">Do I need to change my existing phone number? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
         <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">No. We can forward your existing number to the AI, or provide you with a new dedicated number. Either way works.</div>
       </div>
       <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
-        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">What languages does the AI speak? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:start;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">What languages does the AI speak? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
         <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">English, Spanish, Arabic, Dari, Pashto, Urdu, Hindi and more. The AI detects the caller's language automatically and switches.</div>
       </div>
       <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
-        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">What if the AI cannot answer a question? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:start;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">What if the AI cannot answer a question? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
         <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">The AI forwards the call to you or a staff member. You decide what happens for complex situations; the AI handles routine questions so your team only deals with what needs a human.</div>
       </div>
       <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
-        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">Is there a contract or can I cancel anytime? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:start;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">Is there a contract or can I cancel anytime? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
         <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">No long-term contracts. Month-to-month only. If you are not happy, you can cancel with 30 days notice.</div>
       </div>
       <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
-        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">Does it work for multiple locations? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:start;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">Does it work for multiple locations? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
         <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">Yes. We support multi-location restaurant groups with a separate AI configured per location, and a unified dashboard to monitor all locations.</div>
       </div>
       <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
-        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">Will callers know they are talking to an AI? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:start;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">Will callers know they are talking to an AI? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
         <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">Yes, they should. The assistant introduces itself as the restaurant's virtual assistant at the start of the call, in line with EU AI Act transparency rules.</div>
       </div>
       <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
-        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:left;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">How much does it cost? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
+        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:start;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;">How much does it cost? <span style="color:var(--gold);font-size:1.2rem;">+</span></button>
         <div style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">Starter is from €350 per month for one restaurant. Growth and multi-location are quoted on the free demo. The setup fee and VAT are in your proposal. Plans are month to month, with 30 days' notice to cancel.</div>
+      </div>
+
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:start;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;"><span data-i18n="faq.q9">Will it understand accents and a noisy dining room?</span> <span style="color:var(--gold);font-size:1.2rem;" aria-hidden="true">+</span></button>
+        <div data-i18n="faq.a9" style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">When it is unsure, it asks the caller to repeat. If it still cannot follow, it offers to connect them to your team. We don't publish an accuracy percentage. Call the live lines and try a noisy question yourself.</div>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:start;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;"><span data-i18n="faq.q10">What happens when someone asks for a person?</span> <span style="color:var(--gold);font-size:1.2rem;" aria-hidden="true">+</span></button>
+        <div data-i18n="faq.a10" style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">The assistant transfers the call to your team, or takes a message if nobody can pick up. You decide the rule for each restaurant. The routine questions stay with the assistant.</div>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:start;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;"><span data-i18n="faq.q11">Can it switch language in the middle of a call?</span> <span style="color:var(--gold);font-size:1.2rem;" aria-hidden="true">+</span></button>
+        <div data-i18n="faq.a11" style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">Yes, when that language is configured for the restaurant. English and Spanish are in daily use in Houston and Madrid. Arabic, Dari and Pashto are part of the Houston line. Other languages are added when we configure them for you.</div>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:start;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;"><span data-i18n="faq.q12">Do I keep my current phone number?</span> <span style="color:var(--gold);font-size:1.2rem;" aria-hidden="true">+</span></button>
+        <div data-i18n="faq.a12" style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">Yes. Your carrier forwards the existing number to TalkServe. If you set forwarding to trigger when you are busy or do not answer, unanswered calls still reach the assistant, and the assistant can hand back to your team.</div>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:start;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;"><span data-i18n="faq.q13">How is guest data handled?</span> <span style="color:var(--gold);font-size:1.2rem;" aria-hidden="true">+</span></button>
+        <div data-i18n="faq.a13" style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">For a live restaurant, you are the controller of your guests' reservation details and TalkServe processes them to run the assistant. Website demo chat is not stored. The written detail is in the privacy policy.</div>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:start;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;"><span data-i18n="faq.q14">What do halal and allergen answers rely on?</span> <span style="color:var(--gold);font-size:1.2rem;" aria-hidden="true">+</span></button>
+        <div data-i18n="faq.a14" style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">Only the menu information you provide. The assistant does not say a dish is safe. Serious allergies are handed to a person so your team can confirm.</div>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:start;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;"><span data-i18n="faq.q15">What do you need from me to start?</span> <span style="color:var(--gold);font-size:1.2rem;" aria-hidden="true">+</span></button>
+        <div data-i18n="faq.a15" style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">Your menu, opening hours, reservation rules, and access to the phone number and WhatsApp you want us to use. We test it with you before it goes live.</div>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+        <button type="button" onclick="toggleFaq(this)" style="width:100%;text-align:start;padding:1.25rem 1.5rem;background:none;border:none;color:var(--text);font-size:0.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:'Inter',sans-serif;"><span data-i18n="faq.q16">What if I want to stop?</span> <span style="color:var(--gold);font-size:1.2rem;" aria-hidden="true">+</span></button>
+        <div data-i18n="faq.a16" style="display:none;padding:0 1.5rem 1.25rem;color:var(--muted);font-size:0.875rem;line-height:1.7;">Plans are month to month. You can cancel with 30 days' notice. There is no long-term contract.</div>
       </div>
     </div>
   </div>
@@ -619,7 +903,7 @@
 <!-- CTA -->
 <section id="cta">
   <div class="section-label" style="text-align:center;">Get started</div>
-  <h2 class="section-title" style="text-align:center;max-width:640px;margin:0 auto 1.5rem;">Ready to stop missing calls <em>during service?</em></h2>
+  <h2 class="section-title" data-i18n-html="cta.titleHtml" style="text-align:center;max-width:640px;margin:0 auto 1.5rem;">Ready to stop missing calls <em>during service?</em></h2>
   <p style="text-align:center;color:var(--muted);margin-bottom:2.5rem;">Book a free demo. Two restaurants are already live, in Houston and Madrid.</p>
   <div class="hero-btns" style="justify-content:center;">
     <a href="/book" class="btn-gold" style="font-size:1.05rem;padding:1rem 2.5rem;">Book a free demo</a>
@@ -631,19 +915,19 @@
 <footer>
   <div>
     <div class="footer-brand"><img src="/assets/logo.svg" alt="" width="22" height="22"/> TalkServe AI</div>
-    <p class="footer-desc">Intelligent AI receptionists and chatbots for restaurants and small businesses. Available 24/7. Setup in under a day.</p>
+    <p class="footer-desc" data-i18n="foot.desc">Intelligent AI receptionists and chatbots for restaurants and small businesses. Available 24/7. Setup in under a day.</p>
   </div>
   <div class="footer-col">
     <h4>Services</h4>
     <a href="#features">AI Phone Receptionist</a>
     <a href="#features">WhatsApp Chatbot</a>
     <a href="#features">Email Auto-Reply</a>
-    <a href="/integrations">Integrations</a>
+    <a href="/integrations" data-i18n="nav.integrations">Integrations</a>
   </div>
   <div class="footer-col">
     <h4>Company</h4>
-    <a href="/about">Our Story</a>
-    <a href="/partners">Case Studies</a>
+    <a href="/about" data-i18n="nav.about">Our Story</a>
+    <a href="/partners" data-i18n="nav.partners">Case Studies</a>
     <a href="/trust">Trust &amp; Privacy</a>
     <a href="/privacy">Privacy Policy</a>
     <a href="/terms">Terms</a>
@@ -658,7 +942,7 @@
   </div>
 </footer>
 <div class="footer-bottom">
-  <p class="ai-disclosure">TalkServe assistants are AI systems. On a call or message, the assistant tells the guest they are speaking with the restaurant's virtual assistant, unless that is already clear from the context.</p>
+  <p class="ai-disclosure" data-i18n="foot.disclosure">TalkServe assistants are AI systems. On a call or message, the assistant tells the guest they are speaking with the restaurant's virtual assistant, unless that is already clear from the context.</p>
   © 2026 TalkServe AI. All rights reserved. Built with ❤️ for the hospitality industry.<br/>
   Built by <a href="https://noman-portfolio-production.up.railway.app" style="color:var(--gold);text-decoration:none;">Noman Ahmadzai</a> · Madrid, Spain
 </div>
@@ -707,11 +991,11 @@ async function callAI(userMessage) {
       body: JSON.stringify({ messages: chatHistory })
     });
     const data = await res.json();
-    const reply = data.reply || "Could you repeat that? 😊";
+    const reply = data.reply || ((window.TalkServeI18n && TalkServeI18n.t('chat.repeat')) || "Could you repeat that? 😊");
     chatHistory.push({ role: 'assistant', content: reply });
     return reply;
   } catch (e) {
-    return "Sorry, I'm having a moment! Please call us at (832) 430-1032 📞";
+    return (window.TalkServeI18n && TalkServeI18n.t('chat.fallback')) || "Sorry, I'm having a moment! Please call us at (832) 430-1032 📞";
   }
 }
 
@@ -765,7 +1049,7 @@ document.addEventListener('DOMContentLoaded', function() {
     e.preventDefault();
     const btn = this.querySelector('.form-submit');
     const email = this.querySelector('input[type="email"]').value;
-    btn.textContent = 'Sending...';
+    btn.textContent = (window.TalkServeI18n && TalkServeI18n.t('modal.sending')) || 'Sending...';
     btn.disabled = true;
     try {
       const res = await fetch('https://formspree.io/f/xwvalojd', {
@@ -778,24 +1062,35 @@ document.addEventListener('DOMContentLoaded', function() {
         document.getElementById('formSuccess').style.display = 'block';
         document.getElementById('successEmail').textContent = email;
       } else {
-        btn.textContent = 'Error — try again';
+        btn.textContent = (window.TalkServeI18n && TalkServeI18n.t('modal.error')) || 'Error — try again';
         btn.disabled = false;
       }
     } catch(err) {
-      btn.textContent = 'Error — try again';
+      btn.textContent = (window.TalkServeI18n && TalkServeI18n.t('modal.error')) || 'Error — try again';
       btn.disabled = false;
     }
   });
 
-  setTimeout(function() {
-    showTyping();
-    setTimeout(function() {
-      hideTyping();
-      var welcome = getGreeting() + "! 👋 Welcome to Tolo Kabab House. I'm your AI assistant — ask me about our menu, hours, reservations, or anything else. How can I help you today?";
-      addMessage(welcome, false);
-      chatHistory.push({ role: 'assistant', content: welcome });
-    }, 900);
-  }, 400);
+  function welcomeKey() {
+    var h = new Date().getHours();
+    if (h >= 5 && h < 12) return 'chat.welcomeMorning';
+    if (h >= 12 && h < 17) return 'chat.welcomeAfternoon';
+    if (h >= 17 && h < 21) return 'chat.welcomeEvening';
+    return 'chat.welcomeNight';
+  }
+  function refreshWelcome() {
+    if (!window.TalkServeI18n || !TalkServeI18n.ready()) return;
+    if (chatHistory.some(function (m) { return m.role === 'user'; })) return;
+    var body = document.getElementById('demoChatBody');
+    if (!body) return;
+    body.innerHTML = '';
+    chatHistory.length = 0;
+    var welcome = TalkServeI18n.t(welcomeKey());
+    addMessage(welcome, false);
+    chatHistory.push({ role: 'assistant', content: welcome });
+  }
+  document.addEventListener('talkserve:lang', refreshWelcome);
+  refreshWelcome();
 });
 </script>
 
@@ -869,6 +1164,17 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <script src="/assets/site-config.js"></script>
 <script src="/assets/site.js"></script>
+
+<div class="hear-strip" id="hearStrip" hidden>
+  <button type="button" class="hear-dismiss" aria-label="Dismiss">×</button>
+  <span class="hear-label"><span class="hear-dot" aria-hidden="true"></span><span data-i18n="strip.label">Hear it live</span></span>
+  <a class="hear-call" data-hear="madrid" href="tel:+34911677963">🇪🇸 <span data-i18n="strip.madridName">Du Liban</span> · <bdi dir="ltr">+34 911 677 963</bdi></a>
+  <a class="hear-call" data-hear="houston" href="tel:+18324301032">🇺🇸 <span data-i18n="strip.houstonName">Tolo Kabab House</span> · <bdi dir="ltr">(832) 430-1032</bdi></a>
+  <a class="btn-gold hear-book" href="/book" data-i18n="strip.cta">Book a demo</a>
+</div>
+
+<script src="/assets/i18n.js"></script>
+<script src="/assets/features.js"></script>
 </body>
 </html>
 
